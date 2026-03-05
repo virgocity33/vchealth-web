@@ -1,11 +1,11 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'VC Health Hub | Vitality & Performance',
-  description: 'Premium supplements and personalized wellness solutions for your peak performance.',
+  title: 'VC Health | Medical Medium Protocol Supplements',
+  description: 'Pure, high-quality supplements curated for Medical Medium protocols. Heal your body with nature at vchealth.com.',
+  metadataBase: new URL('https://vchealth.com'),
 };
 
 export default function RootLayout({
