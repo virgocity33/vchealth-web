@@ -1,0 +1,29 @@
+
+{
+  "entities": {
+    "Supplement": {
+      "title": "Supplement",
+      "description": "A Medical Medium recommended supplement with affiliate links.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Name of the supplement" },
+        "slug": { "type": "string", "description": "URL friendly identifier" },
+        "description": { "type": "string", "description": "General description" },
+        "medicalMediumBenefits": { "type": "string", "description": "Why Medical Medium recommends this" },
+        "amazonUrl": { "type": "string", "description": "Amazon affiliate link" },
+        "imageUrl": { "type": "string", "description": "Path to supplement image" },
+        "category": { "type": "string", "enum": ["Daily Essentials", "Neurological Support", "Immune Boost", "Detox"] }
+      },
+      "required": ["name", "slug", "description", "amazonUrl"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com"]
+  },
+  "firestore": {
+    "/supplements/{supplementId}": {
+      "schema": "Supplement",
+      "description": "Collection of Medical Medium recommended supplements"
+    }
+  }
+}

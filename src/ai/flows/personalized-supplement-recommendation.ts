@@ -1,27 +1,22 @@
+
 'use server';
 /**
- * @fileOverview An AI agent that provides personalized supplement recommendations.
- *
- * - personalizedRecommendation - A function that handles the personalized supplement recommendation process.
- * - PersonalizedRecommendationInput - The input type for the personalizedRecommendation function.
- * - PersonalizedRecommendationOutput - The return type for the personalizedRecommendation function.
+ * @fileOverview An AI agent that provides personalized supplement recommendations based on Medical Medium protocols.
  */
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const PersonalizedRecommendationInputSchema = z.object({
-  healthGoals: z
+  symptoms: z
     .string()
     .describe(
-      'A comma-separated list of the user\'s health goals (e.g., "muscle gain, improved sleep, better digestion").'
+      'A description of the user\'s health issues or symptoms (e.g., "brain fog, low energy, skin issues").'
     ),
-  healthInterests: z
-    .array(z.string())
-    .describe(
-      'An array of the user\'s health interests or preferred supplement categories (e.g., ["vitamins", "protein", "probiotics"]).'
-    )
-    .optional(),
+  focusArea: z
+    .string()
+    .optional()
+    .describe('Specific focus like "Neurological", "Liver", or "Immune".'),
 });
 export type PersonalizedRecommendationInput = z.infer<
   typeof PersonalizedRecommendationInputSchema
@@ -31,15 +26,14 @@ const PersonalizedRecommendationOutputSchema = z.object({
   recommendations: z
     .array(
       z.object({
-        name: z.string().describe('The name of the recommended supplement.'),
-        description:
-          z.string().describe('A brief description of the supplement.'),
-        benefits: z
-          .array(z.string())
-          .describe('A list of key benefits of the supplement.'),
+        name: z.string().describe('The name of the MM recommended supplement.'),
+        reason:
+          z.string().describe('Why this is helpful specifically for the symptoms described based on MM knowledge.'),
+        dosageNote: z.string().describe('A general note about starting slowly or typical protocol advice.'),
+        benefits: z.array(z.string()),
       })
     )
-    .describe('A list of personalized supplement recommendations.'),
+    .describe('A list of personalized MM supplement recommendations.'),
 });
 export type PersonalizedRecommendationOutput = z.infer<
   typeof PersonalizedRecommendationOutputSchema
@@ -55,17 +49,15 @@ const prompt = ai.definePrompt({
   name: 'personalizedSupplementRecommendationPrompt',
   input: {schema: PersonalizedRecommendationInputSchema},
   output: {schema: PersonalizedRecommendationOutputSchema},
-  prompt: `You are a highly knowledgeable and experienced health and wellness expert specializing in dietary supplements.
-Your task is to provide personalized supplement recommendations based on a user's health goals and interests.
+  prompt: `You are an expert in Medical Medium protocols. Your task is to suggest specific supplements based on the user's symptoms.
 
-Carefully consider the user's health goals and any specified interests to suggest relevant supplements.
-For each recommendation, provide the supplement's name, a brief description, and a list of its key benefits.
-Ensure your recommendations are practical and align with common wellness practices.
+Focus on core MM recommendations like Liquid B12 (Adeno/Cyano), Zinc Sulfate, Lemon Balm, Cat's Claw, Spirulina, Micro-C, etc.
+Explain the specific spiritual or physical benefit for the symptom mentioned (e.g., B12 for the nervous system, Zinc for the liver/immune).
 
-Health Goals: {{{healthGoals}}}
-{{#if healthInterests}}
-Health Interests: {{#each healthInterests}}{{{this}}}{{#unless @last}}, {{/unless}}{{/each}}
-{{/if}}`,
+Always advise starting slowly and consulting with a health professional.
+
+Symptoms/Health Issues: {{{symptoms}}}
+{{#if focusArea}}Focus Area: {{{focusArea}}}{{/if}}`,
 });
 
 const personalizedRecommendationFlow = ai.defineFlow(
