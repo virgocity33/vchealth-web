@@ -5,7 +5,7 @@ import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { ShoppingCart, Star, Plus } from "lucide-react";
 
 const categories = ["All", "Muscle", "Focus", "Vitamins", "Energy"];
@@ -17,7 +17,7 @@ const products = [
     category: "Muscle",
     price: "$54.99",
     rating: 4.9,
-    image: PlaceHolderImages.find((img) => img.id === "supplement-protein")!,
+    image: getPlaceholderImage("supplement-protein"),
     benefits: ["25g Protein", "Fast Absorption", "Zero Sugars"],
   },
   {
@@ -26,7 +26,7 @@ const products = [
     category: "Vitamins",
     price: "$29.99",
     rating: 4.8,
-    image: PlaceHolderImages.find((img) => img.id === "supplement-vitamins")!,
+    image: getPlaceholderImage("supplement-vitamins"),
     benefits: ["24 Essential Minerals", "Immune Support", "Energy Boost"],
   },
   {
@@ -35,7 +35,7 @@ const products = [
     category: "Energy",
     price: "$44.99",
     rating: 5.0,
-    image: PlaceHolderImages.find((img) => img.id === "supplement-preworkout")!,
+    image: getPlaceholderImage("supplement-preworkout"),
     benefits: ["Explosive Energy", "L-Citrulline", "No Crash"],
   },
   {
@@ -44,7 +44,7 @@ const products = [
     category: "Focus",
     price: "$39.99",
     rating: 4.7,
-    image: PlaceHolderImages.find((img) => img.id === "supplement-protein")!, // Fallback to protein for variety
+    image: getPlaceholderImage("supplement-protein"), // Fallback for variety
     benefits: ["Mental Clarity", "Ashwagandha", "Non-Stimulant"],
   },
 ];

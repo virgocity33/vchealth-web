@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { ArrowRight, Zap } from "lucide-react";
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === "hero-lifestyle")!;
+  const heroImage = getPlaceholderImage("hero-lifestyle");
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">

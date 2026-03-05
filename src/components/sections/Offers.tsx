@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { Timer, Gift, Percent } from "lucide-react";
 
 export function Offers() {
-  const offerImage = PlaceHolderImages.find((img) => img.id === "offer-bundle")!;
+  const offerImage = getPlaceholderImage("offer-bundle");
 
   return (
     <section id="offers" className="py-24 bg-background/50 relative">

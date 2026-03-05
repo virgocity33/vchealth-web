@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { CheckCircle2, ShieldCheck, Microscope, Leaf } from "lucide-react";
 
 const values = [
@@ -11,7 +11,7 @@ const values = [
 ];
 
 export function About() {
-  const aboutImage = PlaceHolderImages.find((img) => img.id === "about-mission")!;
+  const aboutImage = getPlaceholderImage("about-mission");
 
   return (
     <section id="about" className="py-24 bg-background overflow-hidden">
