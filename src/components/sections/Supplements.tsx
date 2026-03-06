@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -24,10 +25,10 @@ export function Supplements() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div className="space-y-4">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase italic">
-              MM Trusted <span className="text-primary">Supplements</span>
+              VC Trusted <span className="text-primary">Supplements</span>
             </h2>
             <p className="text-sm sm:text-base text-muted-foreground max-w-xl">
-              Specific forms of vitamins and herbs recommended by Medical Medium protocols for maximum purity and effectiveness.
+              Specific forms of vitamins and herbs recommended by premium wellness protocols for maximum purity and effectiveness.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -84,7 +85,7 @@ export function Supplements() {
                   asChild
                 >
                   <Link href={`/supplements/${product.slug}`}>
-                    Protocol Details <Eye className="h-4 w-4" />
+                    Supplement Details <Eye className="h-4 w-4" />
                   </Link>
                 </Button>
               </CardFooter>

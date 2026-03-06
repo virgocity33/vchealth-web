@@ -1,3 +1,4 @@
+
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MM_SUPPLEMENTS } from "@/lib/supplements-data";
@@ -52,7 +53,7 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
                   {supplement.name}
                 </h1>
                 <p className="text-xl text-primary font-bold italic">
-                  Medical Medium Recommended
+                  Premium Quality Recommended
                 </p>
               </div>
 

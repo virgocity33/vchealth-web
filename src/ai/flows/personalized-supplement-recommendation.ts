@@ -1,7 +1,7 @@
 
 'use server';
 /**
- * @fileOverview An AI agent that provides personalized supplement recommendations based on Medical Medium protocols.
+ * @fileOverview An AI agent that provides personalized supplement recommendations based on holistic wellness protocols.
  */
 
 import {ai} from '@/ai/genkit';
@@ -26,14 +26,14 @@ const PersonalizedRecommendationOutputSchema = z.object({
   recommendations: z
     .array(
       z.object({
-        name: z.string().describe('The name of the MM recommended supplement.'),
+        name: z.string().describe('The name of the recommended wellness supplement.'),
         reason:
-          z.string().describe('Why this is helpful specifically for the symptoms described based on MM knowledge.'),
+          z.string().describe('Why this is helpful specifically for the symptoms described based on holistic wellness knowledge.'),
         dosageNote: z.string().describe('A general note about starting slowly or typical protocol advice.'),
         benefits: z.array(z.string()),
       })
     )
-    .describe('A list of personalized MM supplement recommendations.'),
+    .describe('A list of personalized wellness supplement recommendations.'),
 });
 export type PersonalizedRecommendationOutput = z.infer<
   typeof PersonalizedRecommendationOutputSchema
@@ -49,10 +49,10 @@ const prompt = ai.definePrompt({
   name: 'personalizedSupplementRecommendationPrompt',
   input: {schema: PersonalizedRecommendationInputSchema},
   output: {schema: PersonalizedRecommendationOutputSchema},
-  prompt: `You are an expert in Medical Medium protocols. Your task is to suggest specific supplements based on the user's symptoms.
+  prompt: `You are an expert in holistic wellness and supplement protocols. Your task is to suggest specific high-quality supplements based on the user's symptoms.
 
-Focus on core MM recommendations like Liquid B12 (Adeno/Cyano), Zinc Sulfate, Lemon Balm, Cat's Claw, Spirulina, Micro-C, etc.
-Explain the specific spiritual or physical benefit for the symptom mentioned (e.g., B12 for the nervous system, Zinc for the liver/immune).
+Focus on core bioavailable recommendations like Liquid B12 (Adeno/Cyano), Zinc Sulfate, Lemon Balm, Cat's Claw, Spirulina, Micro-C, etc.
+Explain the specific physical benefit for the symptom mentioned (e.g., B12 for the nervous system, Zinc for the liver/immune).
 
 Always advise starting slowly and consulting with a health professional.
 

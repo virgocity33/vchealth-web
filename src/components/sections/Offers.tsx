@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -18,17 +19,17 @@ export function Offers() {
               <span className="font-bold uppercase tracking-widest text-sm">Limited Time Offer</span>
             </div>
             <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tighter uppercase italic leading-none">
-              The <span className="text-primary">Ultimate</span> <br /> Starter Bundle
+              The <span className="text-primary">Ultimate</span> <br /> Vitality Bundle
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Everything you need to kickstart your fitness journey. Includes Protein, Pre-Workout, and Multivitamins at an exclusive price.
+              Everything you need to kickstart your wellness journey. Includes B12, Zinc, and Micro-C at an exclusive price.
             </p>
             <div className="grid grid-cols-2 gap-4">
               <div className="flex items-center gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
                 <Gift className="h-10 w-10 text-primary" />
                 <div>
                   <p className="font-bold text-white">Free Gift</p>
-                  <p className="text-xs text-muted-foreground">Shaker Bottle</p>
+                  <p className="text-xs text-muted-foreground">Wellness Guide</p>
                 </div>
               </div>
               <div className="flex items-center gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">

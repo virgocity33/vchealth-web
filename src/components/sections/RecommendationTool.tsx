@@ -43,10 +43,10 @@ export function RecommendationTool() {
             <BrainCircuit className="h-8 w-8" />
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase italic">
-            MM <span className="text-primary">AI Advisor</span>
+            VC <span className="text-primary">AI Advisor</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Describe your symptoms or health goals, and our AI will suggest supplements based on Medical Medium protocols.
+            Describe your symptoms or health goals, and our AI will suggest supplements based on high-quality wellness protocols.
           </p>
         </div>
 
@@ -84,7 +84,7 @@ export function RecommendationTool() {
                 <div className="h-px bg-white/10 w-full" />
                 <div className="flex items-center gap-3 p-4 rounded-2xl bg-primary/5 border border-primary/10 text-primary-foreground/90 text-xs sm:text-sm">
                   <AlertCircle className="h-5 w-5 text-primary shrink-0" />
-                  <p className="italic">AI generated guidance based on MM protocols. Always start slow and consult a doctor.</p>
+                  <p className="italic">AI generated guidance based on wellness protocols. Always start slow and consult a doctor.</p>
                 </div>
                 <div className="grid gap-6">
                   {result.recommendations.map((rec, idx) => (

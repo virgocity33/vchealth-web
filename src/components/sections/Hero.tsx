@@ -20,14 +20,14 @@ export function Hero() {
         <div className="space-y-6 sm:space-y-8 text-center lg:text-left">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] sm:text-xs font-bold uppercase tracking-widest animate-pulse">
             <Sparkles className="h-3 w-3 fill-primary" />
-            Medical Medium Protocol Support
+            Premium Protocol Support
           </div>
           <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] tracking-tighter text-white break-words uppercase">
             HEAL YOUR BODY <br />
             <span className="text-primary italic">WITH NATURE</span>
           </h1>
           <p className="text-sm sm:text-base md:text-lg lg:text-xl text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            Curated, high-quality supplements recommended by Medical Medium protocols to help you cleanse, recover, and reach peak vitality.
+            Curated, high-quality supplements recommended by holistic wellness protocols to help you cleanse, recover, and reach peak vitality.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
             <Button
@@ -54,7 +54,7 @@ export function Hero() {
             <div className="w-px h-10 bg-border" />
             <div>
               <p className="text-lg sm:text-2xl font-bold text-white">Trusted</p>
-              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider">MM Protocol</p>
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wider">Wellness Protocol</p>
             </div>
           </div>
         </div>
