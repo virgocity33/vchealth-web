@@ -49,7 +49,7 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
             {/* Content Section */}
             <div className="space-y-8">
               <div className="space-y-4">
-                <h1 className="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase italic leading-none">
+                <h1 className="text-4xl md:text-5xl font-black text-white tracking-tighter uppercase italic leading-none">
                   {supplement.name}
                 </h1>
                 <p className="text-xl text-primary font-bold italic">
@@ -60,9 +60,9 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
               <div className="space-y-6">
                 <div className="p-6 rounded-3xl bg-white/5 border border-white/10">
                   <h3 className="text-white font-bold uppercase tracking-widest text-sm mb-4">What it does</h3>
-                  <p className="text-muted-foreground leading-relaxed">
+                  <div className="text-muted-foreground leading-relaxed whitespace-pre-line space-y-4">
                     {supplement.detailedBenefits}
-                  </p>
+                  </div>
                 </div>
 
                 <div className="space-y-4">
