@@ -18,7 +18,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
   {
     id: "liquid-b12",
     slug: "liquid-b12",
-    name: "Liquid B12 (Adeno/Cyano)",
+    name: "Premium Liquid B12 (Adeno/Cyano)",
     category: "Daily Essentials",
     rating: 5.0,
     image: getPlaceholderImage("supp-b12"),
@@ -30,7 +30,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
   {
     id: "liquid-zinc",
     slug: "liquid-zinc",
-    name: "Liquid Zinc Sulfate",
+    name: "Premium Liquid Zinc Sulfate",
     category: "Immune",
     rating: 4.9,
     image: getPlaceholderImage("supp-zinc"),
@@ -42,7 +42,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
   {
     id: "micro-c",
     slug: "micro-c",
-    name: "Micro-C with Rose Hips",
+    name: "Buffered Vitamin C with Rose Hips",
     category: "Immune",
     rating: 4.9,
     image: getPlaceholderImage("supp-micro-c"),
@@ -54,7 +54,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
   {
     id: "lemon-balm",
     slug: "lemon-balm",
-    name: "Lemon Balm Extract",
+    name: "Organic Lemon Balm Extract",
     category: "Neurological",
     rating: 4.8,
     image: getPlaceholderImage("supp-lemon-balm"),
