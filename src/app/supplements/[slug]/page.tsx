@@ -7,8 +7,9 @@ import { Button } from "@/components/ui/button";
 import { ExternalLink, CheckCircle2, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 
-export default async function SupplementPage({ params }: { params: { slug: string } }) {
-  const supplement = MM_SUPPLEMENTS.find((s) => s.slug === params.slug);
+export default async function SupplementPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const supplement = MM_SUPPLEMENTS.find((s) => s.slug === slug);
 
   if (!supplement) {
     notFound();

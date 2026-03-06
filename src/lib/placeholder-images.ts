@@ -7,52 +7,57 @@ export type ImagePlaceholder = {
 
 export const PlaceHolderImages: ImagePlaceholder[] = [
   {
-    "id": "hero-lifestyle",
-    "description": "Athletic person training in a dark modern gym environment",
-    "imageUrl": "https://picsum.photos/seed/vc-hero/1200/800",
-    "imageHint": "fitness athlete"
+    "id": "hero-medical",
+    "description": "Clean, bright wellness environment with fresh fruits and herbs",
+    "imageUrl": "https://picsum.photos/seed/mm-hero/1200/800",
+    "imageHint": "wellness nature"
   },
   {
-    "id": "supplement-protein",
-    "description": "Premium whey protein isolate container",
-    "imageUrl": "https://picsum.photos/seed/vc-protein/600/600",
-    "imageHint": "protein powder"
+    "id": "supp-b12",
+    "description": "Liquid B12 supplement bottle",
+    "imageUrl": "https://picsum.photos/seed/mm-b12/600/600",
+    "imageHint": "medicine bottle"
   },
   {
-    "id": "supplement-vitamins",
-    "description": "Daily multivitamin complex bottle",
-    "imageUrl": "https://picsum.photos/seed/vc-vitamins/600/600",
-    "imageHint": "vitamin supplements"
+    "id": "supp-zinc",
+    "description": "Liquid Zinc Sulfate supplement",
+    "imageUrl": "https://picsum.photos/seed/mm-zinc/600/600",
+    "imageHint": "herbal drop"
   },
   {
-    "id": "supplement-preworkout",
-    "description": "Energy-boosting pre-workout supplement",
-    "imageUrl": "https://picsum.photos/seed/vc-pre/600/600",
-    "imageHint": "energy drink"
+    "id": "supp-micro-c",
+    "description": "Vitamin C capsules with Rose Hips",
+    "imageUrl": "https://picsum.photos/seed/mm-microc/600/600",
+    "imageHint": "vitamin capsules"
   },
   {
-    "id": "offer-bundle",
-    "description": "A set of fitness supplements bundled together",
-    "imageUrl": "https://picsum.photos/seed/vc-bundle/800/600",
-    "imageHint": "supplement stack"
+    "id": "supp-lemon-balm",
+    "description": "Herbal lemon balm extract",
+    "imageUrl": "https://picsum.photos/seed/mm-lemon/600/600",
+    "imageHint": "herbal extract"
   },
   {
     "id": "about-mission",
-    "description": "Scientific lab setting focusing on health innovation",
-    "imageUrl": "https://picsum.photos/seed/vc-about/1000/600",
-    "imageHint": "science lab"
+    "description": "Natural healing ingredients and fresh herbs",
+    "imageUrl": "https://picsum.photos/seed/mm-about/1000/600",
+    "imageHint": "herbal medicine"
+  },
+  {
+    "id": "offer-bundle",
+    "description": "A collection of pure liquid supplements",
+    "imageUrl": "https://picsum.photos/seed/mm-bundle/800/600",
+    "imageHint": "supplement bottles"
   }
 ];
 
 export function getPlaceholderImage(id: string): ImagePlaceholder {
   const found = PlaceHolderImages.find((img) => img.id === id);
   if (!found) {
-    // Return a safe fallback to prevent crashes
     return {
       id: 'fallback',
       description: 'Placeholder image',
       imageUrl: `https://picsum.photos/seed/${id}/800/600`,
-      imageHint: 'fitness'
+      imageHint: 'wellness'
     };
   }
   return found;
