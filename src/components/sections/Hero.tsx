@@ -23,8 +23,8 @@ export function Hero() {
             90-Day Transformation Protocol
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1] tracking-tighter text-white break-words uppercase">
-            BLOAT TO <br />
-            <span className="text-primary italic">THE GOAT</span>
+            FROM BLOAT <br />
+            <span className="text-primary italic">TO THE GOAT</span>
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-white font-bold uppercase tracking-tight">
             MEN: LOSE 40LBS IN 90 DAYS ⚡️
@@ -77,7 +77,7 @@ export function Hero() {
             <div className="absolute bottom-8 left-8 right-8">
               <div className="bg-black/60 backdrop-blur-md p-4 rounded-2xl border border-white/10">
                 <p className="text-primary font-black italic uppercase text-xl">"I lost 42lbs in 11 weeks without touching a protein shake."</p>
-                <p className="text-white/70 text-xs mt-1 font-bold">- MIKE, BLOAT TO GOAT ALUMNI</p>
+                <p className="text-white/70 text-xs mt-1 font-bold">- MIKE, FROM BLOAT TO THE GOAT ALUMNI</p>
               </div>
             </div>
           </div>

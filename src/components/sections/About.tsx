@@ -39,7 +39,7 @@ export function About() {
           <div className="space-y-8">
             <div className="space-y-4">
               <h2 className="text-4xl md:text-5xl font-extrabold tracking-tighter text-white uppercase italic leading-none">
-                THE <span className="text-primary italic">BLOAT TO GOAT</span> <br /> PHILOSOPHY
+                THE <span className="text-primary italic">FROM BLOAT TO THE GOAT</span> <br /> PHILOSOPHY
               </h2>
               <p className="text-xl text-white font-bold leading-relaxed italic">
                 Radical results require radical shifts in perspective.

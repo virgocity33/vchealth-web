@@ -19,7 +19,7 @@ export function Offers() {
               <span className="font-black uppercase tracking-widest text-sm">High-Ticket Transformation</span>
             </div>
             <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tighter uppercase italic leading-[0.9]">
-              BLOAT TO <span className="text-primary italic">GOAT</span> <br /> 
+              FROM BLOAT TO <span className="text-primary italic">THE GOAT</span> <br /> 
               90-DAY PROGRAM
             </h2>
             <div className="space-y-4">
