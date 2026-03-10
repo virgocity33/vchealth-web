@@ -3,15 +3,15 @@
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
-import { Menu, X, HeartPulse } from "lucide-react";
+import { Menu, X, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { name: "Home", href: "#home" },
   { name: "Supplements", href: "#supplements" },
-  { name: "Offers", href: "#offers" },
-  { name: "About", href: "#about" },
+  { name: "Program", href: "#offers" },
+  { name: "Philosophy", href: "#about" },
 ];
 
 export function Navbar() {
@@ -35,8 +35,8 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <HeartPulse className="h-8 w-8 text-primary group-hover:animate-pulse transition-all duration-300" />
-          <span className="text-xl font-extrabold tracking-tighter text-white group-hover:text-primary transition-colors">
+          <Zap className="h-8 w-8 text-primary group-hover:animate-pulse transition-all duration-300 fill-primary" />
+          <span className="text-2xl font-black tracking-tighter text-white group-hover:text-primary transition-colors italic">
             VC <span className="text-primary">HEALTH</span>
           </span>
         </Link>
@@ -47,7 +47,7 @@ export function Navbar() {
             <Link
               key={item.name}
               href={item.href}
-              className="text-sm font-semibold text-foreground/80 hover:text-primary transition-colors uppercase tracking-widest"
+              className="text-xs font-black text-white hover:text-primary transition-colors uppercase tracking-widest italic"
             >
               {item.name}
             </Link>
@@ -55,16 +55,16 @@ export function Navbar() {
           <Button
             variant="default"
             size="sm"
-            className="font-bold glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter"
+            className="font-black italic glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter px-6"
             asChild
           >
-            <Link href="#recommendation">Get Guide</Link>
+            <Link href="#offers">Apply Now</Link>
           </Button>
         </div>
 
         {/* Mobile Nav Trigger */}
         <button
-          className="md:hidden text-foreground hover:text-primary transition-colors"
+          className="md:hidden text-white hover:text-primary transition-colors"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
@@ -79,18 +79,18 @@ export function Navbar() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-lg font-bold text-foreground hover:text-primary transition-colors py-2"
+                className="text-lg font-black italic text-white hover:text-primary transition-colors py-2 uppercase tracking-tighter"
                 onClick={() => setIsOpen(false)}
               >
                 {item.name}
               </Link>
             ))}
             <Button
-              className="w-full font-bold bg-primary text-background hover:bg-secondary transition-all py-6"
+              className="w-full font-black italic bg-primary text-background hover:bg-secondary transition-all py-6 uppercase"
               onClick={() => setIsOpen(false)}
               asChild
             >
-              <Link href="#recommendation">Personalized Guide</Link>
+              <Link href="#offers">Claim My Spot</Link>
             </Button>
           </div>
         </div>
