@@ -9,7 +9,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Clock, User, Mail, CreditCard, CheckCircle2, Sparkles, CalendarDays } from "lucide-react";
+import { Clock, CheckCircle2, CalendarDays, ShieldCheck } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const timeSlots = ["09:00 AM", "10:00 AM", "11:00 AM", "01:00 PM", "02:00 PM", "03:00 PM", "04:00 PM"];
@@ -52,14 +52,14 @@ export function BookingSection() {
             SECURE YOUR <span className="text-primary italic">SESSION</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-medium text-sm sm:text-base">
-            Select your tier and pick your transformation date.
+            Elite 1-on-1 coaching protocol. Reclaim your vitality.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-8 items-start">
           {/* Tier Selection - Left Column */}
           <div className="lg:col-span-4 space-y-6">
-            <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary ml-2 italic">1. Select Coaching Tier</h3>
+            <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary ml-2 italic">1. Select Protocol Tier</h3>
             <RadioGroup value={packageType} onValueChange={setPackageType} className="grid gap-4">
               <Label
                 htmlFor="45min"
@@ -99,6 +99,15 @@ export function BookingSection() {
                 </div>
               </Label>
             </RadioGroup>
+            <div className="p-6 rounded-[2rem] bg-white/5 border border-white/10">
+              <div className="flex items-center gap-2 mb-4">
+                <ShieldCheck className="h-4 w-4 text-primary" />
+                <span className="text-[10px] font-black uppercase tracking-widest text-white italic">Protocol Assurance</span>
+              </div>
+              <p className="text-[10px] text-muted-foreground leading-relaxed uppercase font-bold tracking-wider">
+                All sessions are 100% private. We focus on plant-based optimization to take you from BLOAT to the GOAT.
+              </p>
+            </div>
           </div>
 
           {/* Calendar & Details - Right Column */}
@@ -107,16 +116,17 @@ export function BookingSection() {
               <CardContent className="p-0">
                 <div className="grid md:grid-cols-2">
                   {/* Calendar Interface */}
-                  <div className="p-8 sm:p-10 md:border-r border-white/5 flex flex-col items-center">
-                    <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary italic mb-8 self-start">2. Pick Your Day</h3>
-                    <div className="w-full max-w-[340px]">
-                      <Calendar
-                        mode="single"
-                        selected={date}
-                        onSelect={setDate}
-                        disabled={(date) => date < new Date() || date.getDay() === 0 || date.getDay() === 6}
-                        className="w-full"
-                      />
+                  <div className="p-8 sm:p-10 md:border-r border-white/5 flex flex-col">
+                    <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary italic mb-8">2. Select Your Date</h3>
+                    <div className="flex-grow flex items-center justify-center">
+                      <div className="w-full">
+                        <Calendar
+                          mode="single"
+                          selected={date}
+                          onSelect={setDate}
+                          disabled={(date) => date < new Date() || date.getDay() === 0 || date.getDay() === 6}
+                        />
+                      </div>
                     </div>
                   </div>
 
@@ -140,7 +150,7 @@ export function BookingSection() {
                       
                       <div className="space-y-2">
                         <Label className="text-[10px] font-bold uppercase tracking-widest text-white/50 ml-1">Full Name</Label>
-                        <Input required className="bg-white/5 border-white/10 h-14 rounded-2xl text-white focus:ring-primary" placeholder="Elite Professional" />
+                        <Input required className="bg-white/5 border-white/10 h-14 rounded-2xl text-white focus:ring-primary" placeholder="Elite Athlete" />
                       </div>
 
                       <div className="space-y-2">
