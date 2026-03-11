@@ -1,10 +1,8 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
-import { Supplements } from "@/components/sections/Supplements";
 import { Offers } from "@/components/sections/Offers";
 import { About } from "@/components/sections/About";
-import { RecommendationTool } from "@/components/sections/RecommendationTool";
 import { BookingSection } from "@/components/sections/BookingSection";
 
 export default function Home() {
@@ -13,8 +11,6 @@ export default function Home() {
       <Navbar />
       <main className="flex-grow">
         <Hero />
-        <Supplements />
-        <RecommendationTool />
         <BookingSection />
         <Offers />
         <About />

@@ -8,8 +8,8 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { name: "Home", href: "/#home" },
-  { name: "Supplements", href: "/#supplements" },
+  { name: "Home", href: "/" },
+  { name: "Supplements", href: "/supplements" },
   { name: "Coaching", href: "/#coaching" },
   { name: "The Program", href: "/#offers" },
   { name: "Philosophy", href: "/#about" },
@@ -43,7 +43,6 @@ export function Navbar() {
               fill
               className="object-contain"
               priority
-              data-ai-hint="vc health logo"
             />
           </div>
           <div className="flex flex-col">
