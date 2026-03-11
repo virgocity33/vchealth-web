@@ -1,4 +1,3 @@
-
 import { getPlaceholderImage, type ImagePlaceholder } from "./placeholder-images";
 
 export interface SupplementData {
