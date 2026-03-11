@@ -9,39 +9,39 @@ export type ImagePlaceholder = {
 export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "brand-logo",
-    "description": "VC Health Brand Logo - Green Glow Minimalist",
-    "imageUrl": "https://picsum.photos/seed/vchealthlogo/400/400",
-    "imageHint": "minimalist logo"
+    "description": "VC Health Brand Logo - High Resolution",
+    "imageUrl": "https://picsum.photos/seed/vchealth-official-logo/400/400",
+    "imageHint": "brand logo"
   },
   {
     "id": "hero-medical",
-    "description": "Clean, bright wellness environment with fresh fruits and herbs",
-    "imageUrl": "https://picsum.photos/seed/mm-hero/1200/800",
-    "imageHint": "wellness nature"
+    "description": "Elite fitness transformation and wellness environment",
+    "imageUrl": "https://picsum.photos/seed/vch-hero/1200/800",
+    "imageHint": "fitness wellness"
   },
   {
-    "id": "supp-b12",
-    "description": "Liquid B12 supplement bottle",
-    "imageUrl": "https://picsum.photos/seed/mm-b12/600/600",
-    "imageHint": "medicine bottle"
+    "id": "supp-propolis",
+    "description": "High purity propolis tincture bottle",
+    "imageUrl": "https://picsum.photos/seed/vch-propolis/600/600",
+    "imageHint": "tincture bottle"
   },
   {
-    "id": "supp-zinc",
-    "description": "Liquid Zinc Sulfate supplement",
-    "imageUrl": "https://picsum.photos/seed/mm-zinc/600/600",
-    "imageHint": "herbal drop"
+    "id": "supp-goldenseal",
+    "description": "Premium goldenseal tincture bottle",
+    "imageUrl": "https://picsum.photos/seed/vch-goldenseal/600/600",
+    "imageHint": "herbal extract"
   },
   {
     "id": "about-mission",
-    "description": "Natural healing ingredients and fresh herbs",
-    "imageUrl": "https://picsum.photos/seed/mm-about/1000/600",
-    "imageHint": "herbal medicine"
+    "description": "Natural healing and elite performance philosophy",
+    "imageUrl": "https://picsum.photos/seed/vch-philosophy/1000/600",
+    "imageHint": "nature power"
   },
   {
     "id": "offer-bundle",
-    "description": "A collection of pure liquid supplements",
-    "imageUrl": "https://picsum.photos/seed/mm-bundle/800/600",
-    "imageHint": "supplement bottles"
+    "description": "The BLOAT to the GOAT 90-day protocol results",
+    "imageUrl": "https://picsum.photos/seed/vch-transformation/800/600",
+    "imageHint": "fitness results"
   }
 ];
 

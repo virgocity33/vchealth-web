@@ -21,7 +21,7 @@ export function Footer() {
                   alt="VC Health Logo"
                   fill
                   className="object-contain"
-                  data-ai-hint="logo"
+                  data-ai-hint="brand logo"
                 />
               </div>
               <div className="flex flex-col">
@@ -52,13 +52,10 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Navigation</h4>
             <ul className="space-y-5">
-              {["Shop Supplements", "Flash Offers", "AI Advisor", "Philosophy"].map((link) => (
-                <li key={link}>
-                  <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors inline-flex items-center group font-medium uppercase tracking-wider">
-                    {link} <ArrowUpRight className="ml-1 h-3 w-3 opacity-0 group-hover:opacity-100 transition-opacity" />
-                  </Link>
-                </li>
-              ))}
+              <li><Link href="/#supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Shop Supplements</Link></li>
+              <li><Link href="/#offers" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">The Program</Link></li>
+              <li><Link href="/#recommendation" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">AI Advisor</Link></li>
+              <li><Link href="/#about" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Philosophy</Link></li>
             </ul>
           </div>
 

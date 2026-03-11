@@ -10,10 +10,10 @@ import { cn } from "@/lib/utils";
 import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 const navItems = [
-  { name: "Home", href: "#home" },
-  { name: "Supplements", href: "#supplements" },
-  { name: "The Program", href: "#offers" },
-  { name: "Philosophy", href: "#about" },
+  { name: "Home", href: "/#home" },
+  { name: "Supplements", href: "/#supplements" },
+  { name: "The Program", href: "/#offers" },
+  { name: "Philosophy", href: "/#about" },
 ];
 
 export function Navbar() {
@@ -45,7 +45,7 @@ export function Navbar() {
               fill
               className="object-contain"
               priority
-              data-ai-hint="logo"
+              data-ai-hint="brand logo"
             />
           </div>
           <div className="flex flex-col">
@@ -75,7 +75,7 @@ export function Navbar() {
             className="font-black italic glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter px-6 h-10"
             asChild
           >
-            <Link href="#offers">Apply Now</Link>
+            <Link href="/#offers">Apply Now</Link>
           </Button>
         </div>
 
@@ -107,7 +107,7 @@ export function Navbar() {
               onClick={() => setIsOpen(false)}
               asChild
             >
-              <Link href="#offers">Claim My Spot</Link>
+              <Link href="/#offers">Claim My Spot</Link>
             </Button>
           </div>
         </div>
