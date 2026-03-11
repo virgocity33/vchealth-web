@@ -9,19 +9,22 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Clock, CheckCircle2, CalendarDays, ShieldCheck } from "lucide-react";
+import { Clock, CalendarDays, ShieldCheck } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const timeSlots = ["09:00 AM", "10:00 AM", "11:00 AM", "01:00 PM", "02:00 PM", "03:00 PM", "04:00 PM"];
 
 export function BookingSection() {
   const searchParams = useSearchParams();
-  const [date, setDate] = useState<Date | undefined>(new Date());
+  const [date, setDate] = useState<Date | undefined>(undefined);
   const [packageType, setPackageType] = useState("45min");
   const [loading, setLoading] = useState(false);
   const { toast } = useToast();
 
   useEffect(() => {
+    // Set initial date on client to avoid hydration mismatch
+    setDate(new Date());
+
     const pkg = searchParams.get("package");
     if (pkg && (pkg === "45min" || pkg === "15min")) {
       setPackageType(pkg);
@@ -120,12 +123,15 @@ export function BookingSection() {
                     <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary italic mb-8">2. Select Your Date</h3>
                     <div className="flex-grow flex items-center justify-center">
                       <div className="w-full">
-                        <Calendar
-                          mode="single"
-                          selected={date}
-                          onSelect={setDate}
-                          disabled={(date) => date < new Date()}
-                        />
+                        {date && (
+                          <Calendar
+                            mode="single"
+                            selected={date}
+                            onSelect={setDate}
+                            disabled={(date) => date < new Date(new Date().setHours(0,0,0,0))}
+                          />
+                        )}
+                        {!date && <div className="h-64 flex items-center justify-center text-primary/30 italic">Loading Calendar...</div>}
                       </div>
                     </div>
                   </div>

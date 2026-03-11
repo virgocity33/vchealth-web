@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/Hero";
 import { ProgramTeaser } from "@/components/sections/ProgramTeaser";
 import { CoachingOverview } from "@/components/sections/CoachingOverview";
 import { RecommendationTool } from "@/components/sections/RecommendationTool";
+import { Suspense } from "react";
 
 export default function Home() {
   return (
@@ -23,7 +24,9 @@ export default function Home() {
                 Describe your symptoms. Our AI will analyze your needs and redirect you to the exact high-purity protocols for your transformation.
               </p>
             </div>
-            <RecommendationTool />
+            <Suspense fallback={<div className="h-64 flex items-center justify-center text-primary italic font-black">INITIALIZING ADVISOR...</div>}>
+              <RecommendationTool />
+            </Suspense>
           </div>
         </section>
 

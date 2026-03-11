@@ -2,9 +2,16 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { useState, useEffect } from "react";
 import { Instagram, Twitter, Facebook } from "lucide-react";
 
 export function Footer() {
+  const [year, setYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer className="bg-background border-t border-white/5 pt-24 pb-12">
       <div className="container max-w-7xl mx-auto px-4">
@@ -83,7 +90,7 @@ export function Footer() {
 
         <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">
-            © {new Date().getFullYear()} VC HEALTH. OPTIMIZED FOR ELITE PERFORMANCE.
+            © {year ?? '...'} VC HEALTH. OPTIMIZED FOR ELITE PERFORMANCE.
           </p>
           <div className="flex gap-10">
             <Link href="#" className="text-[10px] text-muted-foreground hover:text-white transition-colors uppercase tracking-widest font-bold">Privacy</Link>
