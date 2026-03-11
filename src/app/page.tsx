@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/Hero";
 import { Offers } from "@/components/sections/Offers";
 import { About } from "@/components/sections/About";
 import { BookingSection } from "@/components/sections/BookingSection";
+import { RecommendationTool } from "@/components/sections/RecommendationTool";
 
 export default function Home() {
   return (
@@ -11,6 +12,22 @@ export default function Home() {
       <Navbar />
       <main className="flex-grow">
         <Hero />
+        
+        {/* Featured Advisor on Homepage */}
+        <section className="py-24 bg-background relative overflow-hidden">
+          <div className="container max-w-7xl mx-auto px-4 relative z-10">
+            <div className="text-center space-y-4 mb-12">
+              <h2 className="text-4xl md:text-5xl font-black text-white tracking-tighter uppercase italic leading-none">
+                AI <span className="text-primary italic">PROTOCOL ADVISOR</span>
+              </h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto font-medium">
+                Describe your symptoms. Our AI will analyze your needs and redirect you to the exact high-purity protocols for your transformation.
+              </p>
+            </div>
+            <RecommendationTool />
+          </div>
+        </section>
+
         <BookingSection />
         <Offers />
         <About />

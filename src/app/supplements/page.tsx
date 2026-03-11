@@ -4,6 +4,7 @@ import { Supplements } from "@/components/sections/Supplements";
 import { RecommendationTool } from "@/components/sections/RecommendationTool";
 import { ChevronLeft } from "lucide-react";
 import Link from "next/link";
+import { Suspense } from "react";
 
 export default function SupplementsPage() {
   return (
@@ -26,10 +27,12 @@ export default function SupplementsPage() {
                   PROTOCOL <span className="text-primary italic">ADVISOR</span>
                 </h1>
                 <p className="text-muted-foreground max-w-2xl mx-auto font-medium">
-                  Use our AI to find the specific supplements for your transformation goals.
+                  Deep dive into specific supplements for your transformation goals.
                 </p>
               </div>
-              <RecommendationTool />
+              <Suspense fallback={<div className="h-64 flex items-center justify-center text-primary italic font-black">INITIALIZING ADVISOR...</div>}>
+                <RecommendationTool />
+              </Suspense>
             </section>
 
             <section id="all-supplements">
