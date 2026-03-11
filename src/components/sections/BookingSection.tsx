@@ -124,7 +124,7 @@ export function BookingSection() {
                           mode="single"
                           selected={date}
                           onSelect={setDate}
-                          disabled={(date) => date < new Date() || date.getDay() === 0 || date.getDay() === 6}
+                          disabled={(date) => date < new Date()}
                         />
                       </div>
                     </div>
