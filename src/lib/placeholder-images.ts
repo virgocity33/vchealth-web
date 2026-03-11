@@ -1,3 +1,4 @@
+
 export type ImagePlaceholder = {
   id: string;
   description: string;
@@ -6,6 +7,12 @@ export type ImagePlaceholder = {
 };
 
 export const PlaceHolderImages: ImagePlaceholder[] = [
+  {
+    "id": "brand-logo",
+    "description": "VC Health Brand Logo",
+    "imageUrl": "https://picsum.photos/seed/vclogo/200/200",
+    "imageHint": "minimalist logo"
+  },
   {
     "id": "hero-medical",
     "description": "Clean, bright wellness environment with fresh fruits and herbs",
@@ -23,18 +30,6 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Liquid Zinc Sulfate supplement",
     "imageUrl": "https://picsum.photos/seed/mm-zinc/600/600",
     "imageHint": "herbal drop"
-  },
-  {
-    "id": "supp-micro-c",
-    "description": "Vitamin C capsules with Rose Hips",
-    "imageUrl": "https://picsum.photos/seed/mm-microc/600/600",
-    "imageHint": "vitamin capsules"
-  },
-  {
-    "id": "supp-lemon-balm",
-    "description": "Herbal lemon balm extract",
-    "imageUrl": "https://picsum.photos/seed/mm-lemon/600/600",
-    "imageHint": "herbal extract"
   },
   {
     "id": "about-mission",

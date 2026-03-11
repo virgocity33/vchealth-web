@@ -2,21 +2,24 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 const navItems = [
   { name: "Home", href: "#home" },
   { name: "Supplements", href: "#supplements" },
-  { name: "Program", href: "#offers" },
+  { name: "The Program", href: "#offers" },
   { name: "Philosophy", href: "#about" },
 ];
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const logo = getPlaceholderImage("brand-logo");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -34,9 +37,17 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group">
-          <Zap className="h-8 w-8 text-primary group-hover:animate-pulse transition-all duration-300 fill-primary" />
-          <span className="text-2xl font-black tracking-tighter text-white group-hover:text-primary transition-colors italic">
+        <Link href="/" className="flex items-center gap-3 group">
+          <div className="relative h-10 w-10 sm:h-12 sm:w-12 rounded-xl overflow-hidden border border-primary/20 bg-white/5 p-1 transition-transform duration-300 group-hover:scale-110">
+            <Image
+              src={logo.imageUrl}
+              alt="VC Health Logo"
+              fill
+              className="object-contain"
+              data-ai-hint="logo icon"
+            />
+          </div>
+          <span className="text-2xl font-black tracking-tighter text-white group-hover:text-primary transition-colors italic uppercase">
             VC <span className="text-primary">HEALTH</span>
           </span>
         </Link>
