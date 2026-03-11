@@ -38,7 +38,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   },
   {
     "id": "offer-bundle",
-    "description": "The BLOAT to the GOAT 90-day protocol results",
+    "description": "The from BLOAT to the GOAT 90-day protocol results",
     "imageUrl": "https://picsum.photos/seed/vch-transformation/800/600",
     "imageHint": "fitness results"
   }

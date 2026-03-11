@@ -6,7 +6,6 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 const navItems = [
   { name: "Home", href: "/#home" },
@@ -18,7 +17,6 @@ const navItems = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const logo = getPlaceholderImage("brand-logo");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -39,7 +37,7 @@ export function Navbar() {
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative h-12 w-12 sm:h-14 sm:w-14 transition-transform duration-300 group-hover:scale-105">
             <Image
-              src={logo.imageUrl}
+              src="/logo.png"
               alt="VC Health Logo"
               fill
               className="object-contain"

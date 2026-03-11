@@ -3,11 +3,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Instagram, Twitter, Facebook } from "lucide-react";
-import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 export function Footer() {
-  const logo = getPlaceholderImage("brand-logo");
-
   return (
     <footer className="bg-background border-t border-white/5 pt-24 pb-12">
       <div className="container max-w-7xl mx-auto px-4">
@@ -16,7 +13,7 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-4 group">
               <div className="relative h-16 w-16 overflow-hidden">
                 <Image
-                  src={logo.imageUrl}
+                  src="/logo.png"
                   alt="VC Health Logo"
                   fill
                   className="object-contain"
