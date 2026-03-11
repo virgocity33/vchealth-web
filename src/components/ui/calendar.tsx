@@ -32,18 +32,18 @@ function Calendar({
         nav_button_previous: "absolute left-1",
         nav_button_next: "absolute right-1",
         table: "w-full border-collapse",
-        head_row: "flex w-full",
+        head_row: "flex w-full mb-2",
         head_cell:
-          "text-muted-foreground rounded-md w-full font-black text-[10px] uppercase tracking-tighter",
-        row: "flex w-full mt-2",
-        cell: "h-10 sm:h-12 w-full text-center text-sm p-0 relative [&:has([aria-selected].day-range-end)]:rounded-r-md [&:has([aria-selected].day-outside)]:bg-accent/50 [&:has([aria-selected])]:bg-accent first:[&:has([aria-selected])]:rounded-l-md last:[&:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20",
+          "text-muted-foreground rounded-md w-full font-black text-[10px] uppercase tracking-widest text-center",
+        row: "flex w-full mt-1",
+        cell: "relative p-0 text-center text-sm focus-within:relative focus-within:z-20 w-full aspect-square",
         day: cn(
           buttonVariants({ variant: "ghost" }),
-          "h-full w-full p-0 font-bold aria-selected:opacity-100 hover:bg-primary/20 hover:text-primary transition-colors"
+          "h-full w-full p-0 font-bold aria-selected:opacity-100 hover:bg-primary/20 hover:text-primary transition-colors rounded-xl border border-transparent"
         ),
         day_range_end: "day-range-end",
         day_selected:
-          "bg-primary text-background hover:bg-primary hover:text-background focus:bg-primary focus:text-background rounded-xl font-black italic",
+          "bg-primary text-background hover:bg-primary hover:text-background focus:bg-primary focus:text-background rounded-xl font-black italic shadow-[0_0_15px_rgba(var(--primary),0.5)]",
         day_today: "bg-white/5 text-primary border border-primary/20",
         day_outside:
           "day-outside text-muted-foreground/30 aria-selected:bg-accent/50 aria-selected:text-muted-foreground",
