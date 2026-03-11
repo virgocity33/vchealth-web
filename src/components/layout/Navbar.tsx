@@ -38,7 +38,7 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative h-12 w-12 sm:h-14 sm:w-14 overflow-hidden transition-transform duration-300 group-hover:scale-105">
+          <div className="relative h-12 w-12 sm:h-14 sm:w-14 transition-transform duration-300 group-hover:scale-105">
             <Image
               src={logo.imageUrl}
               alt="VC Health Logo"
@@ -46,6 +46,10 @@ export function Navbar() {
               className="object-contain"
               priority
               data-ai-hint="brand logo"
+              onError={(e) => {
+                // Fallback if logo.png doesn't exist yet
+                (e.target as any).src = "https://picsum.photos/seed/vclogo/200/200";
+              }}
             />
           </div>
           <div className="flex flex-col">
