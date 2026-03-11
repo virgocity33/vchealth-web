@@ -3,7 +3,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram, Twitter, Facebook, ArrowUpRight } from "lucide-react";
+import { Instagram, Twitter, Facebook } from "lucide-react";
 import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 export function Footer() {

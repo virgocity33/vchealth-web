@@ -46,10 +46,6 @@ export function Navbar() {
               className="object-contain"
               priority
               data-ai-hint="brand logo"
-              onError={(e) => {
-                // Fallback if logo.png doesn't exist yet
-                (e.target as any).src = "https://picsum.photos/seed/vclogo/200/200";
-              }}
             />
           </div>
           <div className="flex flex-col">
