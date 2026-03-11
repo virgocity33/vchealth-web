@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -10,7 +11,7 @@ import { cn } from "@/lib/utils";
 const navItems = [
   { name: "Home", href: "/" },
   { name: "Supplements", href: "/supplements" },
-  { name: "Coaching", href: "/#coaching" },
+  { name: "Coaching", href: "/book" },
   { name: "The Program", href: "/#offers" },
   { name: "Philosophy", href: "/#about" },
 ];
@@ -72,7 +73,7 @@ export function Navbar() {
             className="font-black italic glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter px-6 h-10"
             asChild
           >
-            <Link href="/#offers">Apply Now</Link>
+            <Link href="/book">Apply Now</Link>
           </Button>
         </div>
 
@@ -104,7 +105,7 @@ export function Navbar() {
               onClick={() => setIsOpen(false)}
               asChild
             >
-              <Link href="/#offers">Claim My Spot</Link>
+              <Link href="/book">Claim My Spot</Link>
             </Button>
           </div>
         </div>

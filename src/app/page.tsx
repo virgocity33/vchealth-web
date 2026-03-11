@@ -1,9 +1,10 @@
+
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { Offers } from "@/components/sections/Offers";
 import { About } from "@/components/sections/About";
-import { BookingSection } from "@/components/sections/BookingSection";
+import { CoachingOverview } from "@/components/sections/CoachingOverview";
 import { RecommendationTool } from "@/components/sections/RecommendationTool";
 
 export default function Home() {
@@ -13,7 +14,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         
-        {/* Featured Advisor on Homepage */}
+        {/* AI Advisor Entry Point */}
         <section className="py-24 bg-background relative overflow-hidden">
           <div className="container max-w-7xl mx-auto px-4 relative z-10">
             <div className="text-center space-y-4 mb-12">
@@ -28,7 +29,7 @@ export default function Home() {
           </div>
         </section>
 
-        <BookingSection />
+        <CoachingOverview />
         <Offers />
         <About />
       </main>

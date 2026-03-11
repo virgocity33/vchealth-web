@@ -1,6 +1,8 @@
+
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
 import { Calendar } from "@/components/ui/calendar";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -8,21 +10,28 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Clock, CalendarDays, User, Mail, CreditCard, CheckCircle2 } from "lucide-react";
+import { Clock, User, Mail, CreditCard, CheckCircle2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const timeSlots = ["09:00 AM", "10:00 AM", "11:00 AM", "01:00 PM", "02:00 PM", "03:00 PM", "04:00 PM"];
 
 export function BookingSection() {
+  const searchParams = useSearchParams();
   const [date, setDate] = useState<Date | undefined>(new Date());
   const [packageType, setPackageType] = useState("45min");
   const [loading, setLoading] = useState(false);
   const { toast } = useToast();
 
+  useEffect(() => {
+    const pkg = searchParams.get("package");
+    if (pkg && (pkg === "45min" || pkg === "15min")) {
+      setPackageType(pkg);
+    }
+  }, [searchParams]);
+
   const handleBooking = (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    // Simulate booking process
     setTimeout(() => {
       setLoading(false);
       toast({
@@ -33,27 +42,23 @@ export function BookingSection() {
   };
 
   return (
-    <section id="coaching" className="py-24 bg-background relative overflow-hidden">
+    <section className="relative overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
       
-      <div className="container max-w-6xl mx-auto px-4 relative z-10">
+      <div className="container max-w-6xl mx-auto relative z-10">
         <div className="text-center space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-primary text-xs font-black uppercase tracking-widest italic">
-            <User className="h-4 w-4" />
-            Elite 1-on-1 Access
-          </div>
           <h2 className="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase italic leading-[0.9]">
-            OPTIMIZE YOUR <span className="text-primary italic">PROTOCOL</span>
+            SECURE YOUR <span className="text-primary italic">SESSION</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-medium">
-            Personalized guidance to accelerate your 90-day transformation. Get direct answers on your specific plant-based protocol and performance goals.
+            Select your preferred time slot and complete your booking to lock in your elite performance consultation.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-12">
           {/* Package Selection */}
           <div className="lg:col-span-5 space-y-8">
-            <RadioGroup defaultValue="45min" onValueChange={setPackageType} className="grid gap-6">
+            <RadioGroup value={packageType} onValueChange={setPackageType} className="grid gap-6">
               <Label
                 htmlFor="45min"
                 className={`flex flex-col p-6 rounded-3xl border-2 transition-all cursor-pointer ${
