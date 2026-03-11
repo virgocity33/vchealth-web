@@ -57,7 +57,7 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Client Service</h4>
             <ul className="space-y-5">
-              {["Help Center", "Shipping Policy", "Return Policy", "Contact Us"].map((link) => (
+              {["Help Center", "Contact Us"].map((link) => (
                 <li key={link}>
                   <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">{link}</Link>
                 </li>
