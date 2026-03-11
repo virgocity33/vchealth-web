@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -21,7 +20,7 @@ export function Footer() {
                   alt="VC Health Logo"
                   fill
                   className="object-contain"
-                  data-ai-hint="brand logo"
+                  data-ai-hint="vc health logo"
                 />
               </div>
               <div className="flex flex-col">

@@ -10,7 +10,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "id": "brand-logo",
     "description": "VC Health Brand Logo",
     "imageUrl": "/logo.png",
-    "imageHint": "brand logo"
+    "imageHint": "vc health logo"
   },
   {
     "id": "hero-medical",

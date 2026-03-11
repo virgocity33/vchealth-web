@@ -44,7 +44,7 @@ export function Navbar() {
               fill
               className="object-contain"
               priority
-              data-ai-hint="brand logo"
+              data-ai-hint="vc health logo"
             />
           </div>
           <div className="flex flex-col">
