@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 const navItems = [
   { name: "Home", href: "/#home" },
   { name: "Supplements", href: "/#supplements" },
+  { name: "Coaching", href: "/#coaching" },
   { name: "The Program", href: "/#offers" },
   { name: "Philosophy", href: "/#about" },
 ];
