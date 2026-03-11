@@ -10,46 +10,51 @@ export function Footer() {
   const logo = getPlaceholderImage("brand-logo");
 
   return (
-    <footer className="bg-background border-t border-white/5 pt-20 pb-10">
+    <footer className="bg-background border-t border-white/5 pt-24 pb-12">
       <div className="container max-w-7xl mx-auto px-4">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
-          <div className="space-y-6">
-            <Link href="/" className="flex items-center gap-3 group">
-              <div className="relative h-10 w-10 rounded-xl overflow-hidden border border-primary/20 bg-white/5 p-1">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+          <div className="space-y-8">
+            <Link href="/" className="flex items-center gap-4 group">
+              <div className="relative h-16 w-16 overflow-hidden">
                 <Image
                   src={logo.imageUrl}
                   alt="VC Health Logo"
                   fill
                   className="object-contain"
-                  data-ai-hint="logo icon"
+                  data-ai-hint="logo"
                 />
               </div>
-              <span className="text-2xl font-black tracking-tighter text-white uppercase italic">
-                VC <span className="text-primary">HEALTH</span>
-              </span>
+              <div className="flex flex-col">
+                <span className="text-2xl font-black tracking-tighter text-white uppercase italic">
+                  VC <span className="text-primary">HEALTH</span>
+                </span>
+                <span className="text-[9px] font-bold text-primary uppercase tracking-widest leading-none mt-1">
+                  from BLOAT to the GOAT
+                </span>
+              </div>
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed">
-              Premium wellness and performance brand dedicated to providing high-quality, science-backed protocols for the modern high-achiever.
+            <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
+              Elite performance and wellness brand. We provide the protocols and high-purity supplements used by high-achievers to reclaim their vitality.
             </p>
             <div className="flex gap-4">
-              <Link href="#" className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
+              <Link href="#" className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all border border-white/5">
                 <Instagram className="h-5 w-5" />
               </Link>
-              <Link href="#" className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
+              <Link href="#" className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all border border-white/5">
                 <Twitter className="h-5 w-5" />
               </Link>
-              <Link href="#" className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
+              <Link href="#" className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all border border-white/5">
                 <Facebook className="h-5 w-5" />
               </Link>
             </div>
           </div>
 
           <div>
-            <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-6">Quick Links</h4>
-            <ul className="space-y-4">
+            <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Navigation</h4>
+            <ul className="space-y-5">
               {["Shop Supplements", "Flash Offers", "AI Advisor", "Philosophy"].map((link) => (
                 <li key={link}>
-                  <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors inline-flex items-center group">
+                  <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors inline-flex items-center group font-medium uppercase tracking-wider">
                     {link} <ArrowUpRight className="ml-1 h-3 w-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </Link>
                 </li>
@@ -58,37 +63,39 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-6">Support</h4>
-            <ul className="space-y-4">
+            <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Client Service</h4>
+            <ul className="space-y-5">
               {["Help Center", "Shipping Policy", "Return Policy", "Contact Us"].map((link) => (
                 <li key={link}>
-                  <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">{link}</Link>
+                  <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">{link}</Link>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="space-y-6">
-            <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-6">Stay Connected</h4>
-            <p className="text-sm text-muted-foreground">Subscribe for exclusive early access to program enrollment and supplement drops.</p>
-            <div className="flex gap-2">
-              <input 
-                type="email" 
-                placeholder="Email Address" 
-                className="bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-sm w-full focus:outline-none focus:border-primary text-white"
-              />
-              <button className="bg-primary text-background px-4 py-2 rounded-lg font-bold text-sm hover:bg-secondary transition-all">Join</button>
+          <div className="space-y-8">
+            <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">VIP Access</h4>
+            <p className="text-sm text-muted-foreground leading-relaxed">Join our private list for exclusive protocol updates and supplement availability.</p>
+            <div className="space-y-3">
+              <div className="flex gap-2 p-1.5 bg-white/5 border border-white/10 rounded-2xl">
+                <input 
+                  type="email" 
+                  placeholder="Email Address" 
+                  className="bg-transparent px-4 py-2 text-sm w-full focus:outline-none text-white font-medium"
+                />
+                <button className="bg-primary text-background px-6 py-2 rounded-xl font-black text-xs hover:bg-secondary transition-all uppercase italic tracking-tighter">Join</button>
+              </div>
             </div>
           </div>
         </div>
 
-        <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} VC Health. All rights reserved. Optimized for performance.
+        <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+          <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">
+            © {new Date().getFullYear()} VC HEALTH. OPTIMIZED FOR ELITE PERFORMANCE.
           </p>
-          <div className="flex gap-8">
-            <Link href="#" className="text-xs text-muted-foreground hover:text-white transition-colors">Privacy Policy</Link>
-            <Link href="#" className="text-xs text-muted-foreground hover:text-white transition-colors">Terms of Service</Link>
+          <div className="flex gap-10">
+            <Link href="#" className="text-[10px] text-muted-foreground hover:text-white transition-colors uppercase tracking-widest font-bold">Privacy</Link>
+            <Link href="#" className="text-[10px] text-muted-foreground hover:text-white transition-colors uppercase tracking-widest font-bold">Terms</Link>
           </div>
         </div>
       </div>
