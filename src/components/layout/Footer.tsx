@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -48,9 +49,9 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Navigation</h4>
             <ul className="space-y-5">
-              <li><Link href="/#supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Shop Supplements</Link></li>
-              <li><Link href="/#coaching" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">1-on-1 Coaching</Link></li>
-              <li><Link href="/#offers" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">The Program</Link></li>
+              <li><Link href="/supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Supplements</Link></li>
+              <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">1-on-1 Coaching</Link></li>
+              <li><Link href="/program" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">The Program</Link></li>
               <li><Link href="/#about" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Philosophy</Link></li>
             </ul>
           </div>
