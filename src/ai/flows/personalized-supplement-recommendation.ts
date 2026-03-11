@@ -13,10 +13,6 @@ const PersonalizedRecommendationInputSchema = z.object({
     .describe(
       'A description of the user\'s health issues or symptoms (e.g., "brain fog, low energy, skin issues").'
     ),
-  focusArea: z
-    .string()
-    .optional()
-    .describe('Specific focus like "Neurological", "Liver", or "Immune".'),
 });
 export type PersonalizedRecommendationInput = z.infer<
   typeof PersonalizedRecommendationInputSchema
@@ -49,15 +45,13 @@ const prompt = ai.definePrompt({
   name: 'personalizedSupplementRecommendationPrompt',
   input: {schema: PersonalizedRecommendationInputSchema},
   output: {schema: PersonalizedRecommendationOutputSchema},
-  prompt: `You are an expert in holistic wellness and supplement protocols. Your task is to suggest specific high-quality supplements based on the user's symptoms.
+  prompt: `You are an expert in holistic wellness and pure supplement protocols. Your task is to suggest specific high-quality supplements based on the user's symptoms.
 
-Focus on core bioavailable recommendations like Liquid B12 (Adeno/Cyano), Zinc Sulfate, Lemon Balm, Cat's Claw, Spirulina, Micro-C, etc.
-Explain the specific physical benefit for the symptom mentioned (e.g., B12 for the nervous system, Zinc for the liver/immune).
+Focus on core recommendations such as Propolis, Goldenseal, B12, and Zinc, ensuring you explain the benefits for the nervous system, immune resilience, and detoxification.
 
-Always advise starting slowly and consulting with a health professional.
+Always provide recommendations in a two-paragraph style for descriptions if possible. Strictly avoid mentioning any specific individual or copyrighted protocol names. Focus purely on the physiological and wellness benefits of the supplements.
 
-Symptoms/Health Issues: {{{symptoms}}}
-{{#if focusArea}}Focus Area: {{{focusArea}}}{{/if}}`,
+Symptoms/Health Issues: {{{symptoms}}}`,
 });
 
 const personalizedRecommendationFlow = ai.defineFlow(
