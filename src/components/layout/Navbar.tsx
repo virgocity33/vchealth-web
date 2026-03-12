@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -42,6 +43,11 @@ export function Navbar() {
               fill
               className="object-contain"
               priority
+              onError={(e) => {
+                // Fallback to a styled placeholder if logo.png isn't uploaded yet
+                const target = e.target as HTMLImageElement;
+                target.src = "https://picsum.photos/seed/vclogo/200/200";
+              }}
             />
           </div>
           <div className="flex flex-col">
@@ -71,7 +77,7 @@ export function Navbar() {
             className="font-black italic glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter px-6 h-10"
             asChild
           >
-            <Link href="/book">Apply Now</Link>
+            <Link href="/program">Apply Now</Link>
           </Button>
         </div>
 
@@ -103,7 +109,7 @@ export function Navbar() {
               onClick={() => setIsOpen(false)}
               asChild
             >
-              <Link href="/book">Claim My Spot</Link>
+              <Link href="/program">Claim My Spot</Link>
             </Button>
           </div>
         </div>

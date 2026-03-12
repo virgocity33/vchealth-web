@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -24,7 +25,10 @@ export function Footer() {
                   alt="VC Health Logo"
                   fill
                   className="object-contain"
-                  data-ai-hint="vc health logo"
+                  onError={(e) => {
+                    const target = e.target as HTMLImageElement;
+                    target.src = "https://picsum.photos/seed/vclogo/200/200";
+                  }}
                 />
               </div>
               <div className="flex flex-col">
@@ -36,7 +40,7 @@ export function Footer() {
                 </span>
               </div>
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
+            <p className="text-muted-foreground text-sm leading-relaxed max-w-xs font-medium">
               Elite performance and wellness brand. We provide the protocols and high-purity supplements used by high-achievers to reclaim their vitality.
             </p>
             <div className="flex gap-4">
@@ -55,23 +59,23 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Navigation</h4>
             <ul className="space-y-5">
-              <li><Link href="/supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Supplements</Link></li>
-              <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">1-on-1 Coaching</Link></li>
-              <li><Link href="/program" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">The Program</Link></li>
+              <li><Link href="/supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">Supplements</Link></li>
+              <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">1-on-1 Coaching</Link></li>
+              <li><Link href="/program" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">The Program</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Protocol Hub</h4>
             <ul className="space-y-5">
-              <li><Link href="/supplements#all-supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">All Protocols</Link></li>
-              <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Contact Us</Link></li>
+              <li><Link href="/supplements#all-supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">All Protocols</Link></li>
+              <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">Contact Us</Link></li>
             </ul>
           </div>
 
           <div className="space-y-8">
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">VIP Access</h4>
-            <p className="text-sm text-muted-foreground leading-relaxed">Join our private list for exclusive protocol updates and supplement availability.</p>
+            <p className="text-sm text-muted-foreground leading-relaxed font-medium">Join our private list for exclusive protocol updates and supplement availability.</p>
             <div className="space-y-3">
               <div className="flex gap-2 p-1.5 bg-white/5 border border-white/10 rounded-2xl">
                 <input 
