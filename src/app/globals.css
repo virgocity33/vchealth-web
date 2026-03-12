@@ -7,23 +7,23 @@
   :root {
     --background: 0 0% 0%;
     --foreground: 0 0% 98%;
-    --card: 0 0% 1%;
+    --card: 0 0% 2%;
     --card-foreground: 0 0% 98%;
-    --popover: 0 0% 1%;
+    --popover: 0 0% 2%;
     --popover-foreground: 0 0% 98%;
-    --primary: 142 100% 50%;
+    --primary: 150 100% 50%;
     --primary-foreground: 0 0% 0%;
-    --secondary: 142 100% 40%;
+    --secondary: 150 100% 40%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 4%;
+    --muted: 0 0% 3%;
     --muted-foreground: 0 0% 65%;
-    --accent: 142 100% 50%;
+    --accent: 150 100% 50%;
     --accent-foreground: 0 0% 0%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 7%;
-    --input: 0 0% 7%;
-    --ring: 142 100% 50%;
+    --border: 0 0% 8%;
+    --input: 0 0% 8%;
+    --ring: 150 100% 50%;
     --radius: 1.25rem;
   }
 }
