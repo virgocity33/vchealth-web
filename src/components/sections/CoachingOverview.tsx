@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -20,11 +19,11 @@ const tiers = [
   {
     id: "15min",
     name: "Rapid Check",
-    subtitle: "Protocol Fine-Tuning",
+    subtitle: "Strategy Consultation",
     price: "$39",
     duration: "15 Minutes",
     color: "secondary",
-    features: ["Quick Protocol Adjustment", "Acute Symptom Review", "Maintenance Advice"],
+    features: ["Performance Audit", "Strategic Q&A", "High-Level Guidance", "Goal Assessment"],
     cta: "Book Rapid Check"
   }
 ];
@@ -39,10 +38,10 @@ export function CoachingOverview() {
             Elite 1-on-1 Access
           </div>
           <h2 className="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase italic leading-[0.9]">
-            OPTIMIZE YOUR <span className="text-primary italic">PROTOCOL</span>
+            OPTIMIZE YOUR <span className="text-primary italic">RESULTS</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-medium">
-            Personalized guidance to accelerate your 90-day transformation. Get direct answers on your specific plant-based protocol and performance goals.
+            Personalized guidance to accelerate your performance. Get direct answers on your transformation goals from the VC Health experts.
           </p>
         </div>
 

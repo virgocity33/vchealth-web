@@ -38,7 +38,7 @@ export function BookingSection() {
       setLoading(false);
       toast({
         title: "Booking Request Sent",
-        description: "Check your email for confirmation and payment link.",
+        description: "Check your email for confirmation and session link.",
       });
     }, 1500);
   };
@@ -55,14 +55,14 @@ export function BookingSection() {
             SECURE YOUR <span className="text-primary italic">SESSION</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-medium text-sm sm:text-base">
-            Elite 1-on-1 coaching protocol. Reclaim your vitality.
+            Elite 1-on-1 coaching protocol. Reclaim your radical vitality.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-8 items-start">
           {/* Tier Selection - Left Column */}
           <div className="lg:col-span-4 space-y-6">
-            <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary ml-2 italic">1. Select Protocol Tier</h3>
+            <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary ml-2 italic">1. Select Session Tier</h3>
             <RadioGroup value={packageType} onValueChange={setPackageType} className="grid gap-4">
               <Label
                 htmlFor="45min"
@@ -73,7 +73,7 @@ export function BookingSection() {
                 <div className="flex justify-between items-start mb-4">
                   <div className="space-y-1">
                     <span className="text-xl font-black text-white italic tracking-tighter uppercase">Deep Dive</span>
-                    <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">Full Protocol</p>
+                    <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">Full Protocol Review</p>
                   </div>
                   <RadioGroupItem value="45min" id="45min" className="sr-only" />
                   <span className="text-2xl font-black text-primary italic tracking-tighter">$99</span>
@@ -92,7 +92,7 @@ export function BookingSection() {
                 <div className="flex justify-between items-start mb-4">
                   <div className="space-y-1">
                     <span className="text-xl font-black text-white italic tracking-tighter uppercase">Rapid Check</span>
-                    <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">Fine-Tuning</p>
+                    <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">Strategy Call</p>
                   </div>
                   <RadioGroupItem value="15min" id="15min" className="sr-only" />
                   <span className="text-2xl font-black text-secondary italic tracking-tighter">$39</span>
@@ -108,7 +108,7 @@ export function BookingSection() {
                 <span className="text-[10px] font-black uppercase tracking-widest text-white italic">Protocol Assurance</span>
               </div>
               <p className="text-[10px] text-muted-foreground leading-relaxed uppercase font-bold tracking-wider">
-                All sessions are 100% private. We focus on plant-based optimization to take you from BLOAT to the GOAT.
+                All sessions are 100% private. We focus on performance optimization to take you from BLOAT to the GOAT.
               </p>
             </div>
           </div>
