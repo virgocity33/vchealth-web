@@ -62,13 +62,10 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Client Service</h4>
+            <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Protocol Hub</h4>
             <ul className="space-y-5">
-              {["Help Center", "Contact Us"].map((link) => (
-                <li key={link}>
-                  <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">{link}</Link>
-                </li>
-              ))}
+              <li><Link href="/supplements#all-supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">All Protocols</Link></li>
+              <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-medium uppercase tracking-wider">Contact Us</Link></li>
             </ul>
           </div>
 
