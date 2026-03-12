@@ -8,7 +8,7 @@ import { Zap, Target, Apple, Dumbbell } from "lucide-react";
 const principles = [
   { icon: Apple, title: "CARBS ARE FUEL", desc: "We don't cut carbs. We use them to drive performance and shred fat." },
   { icon: Zap, title: "NO PROTEIN OVERLOAD", desc: "Forget the 'buckets of protein' myth. We focus on clean, bioavailable plant power." },
-  { icon: Target, title: "PRECISION RESULTS", desc: "A specific 90-day protocol designed to take you from bloat to 6-pack." },
+  { icon: Target, title: "PRECISION RESULTS", desc: "A specific 90-day method designed to take you from bloat to 6-pack." },
 ];
 
 export function About() {

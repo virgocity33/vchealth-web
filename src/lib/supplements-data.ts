@@ -57,7 +57,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     benefits: ["Calming Support", "Nervous System Health", "Digestive Balance", "Stress Resilience", "Pure Alcohol-Free Extract"],
     description: "A gentle yet powerful botanical long-valued for its ability to soothe the nervous system and promote emotional balance.",
     detailedBenefits: "Lemon balm is a gentle yet powerful botanical long-valued for its ability to soothe the nervous system and promote emotional balance. Our high-purity, alcohol-free liquid extract provides a concentrated dose of calming compounds that help reduce feelings of stress and tension, making it an essential tool for maintaining focus and resilience in a fast-paced environment.\n\nBeyond its calming effects, lemon balm offers significant digestive support and systemic benefits. It helps maintain a healthy gut-brain axis and supports the body's natural response to environmental stressors. This versatile liquid formula is designed for rapid absorption, providing the clean, plant-based support needed to reclaim your vitality and sustain peak performance throughout the day.",
-    amazonUrl: "https://a.co/d/0352lV4a",
+    amazonUrl: "https://amzn.to/4t0modJ",
   },
   {
     id: "liquid-b12",

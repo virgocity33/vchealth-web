@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
-  description: 'Pure, high-quality supplements curated for peak wellness protocols. Heal your body with nature at vchealth.com.',
+  description: 'Pure, high-quality supplements curated for peak wellness methods. Heal your body with nature at vchealth.com.',
   metadataBase: new URL('https://vchealth.com'),
 };
 
