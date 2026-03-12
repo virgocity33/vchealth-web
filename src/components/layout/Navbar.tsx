@@ -10,7 +10,7 @@ import { BrandLogo } from "@/components/ui/brand-logo";
 
 const navItems = [
   { name: "Home", href: "/" },
-  { name: "Protocols", href: "/supplements" },
+  { name: "Supplements", href: "/supplements" },
   { name: "Coaching", href: "/book" },
   { name: "The Program", href: "/program" },
 ];

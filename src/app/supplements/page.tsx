@@ -1,3 +1,4 @@
+
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Supplements } from "@/components/sections/Supplements";
@@ -24,7 +25,7 @@ export default function SupplementsPage() {
             <section>
               <div className="text-center space-y-4 mb-12">
                 <h1 className="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase italic leading-none">
-                  PROTOCOL <span className="text-primary italic">ADVISOR</span>
+                  SUPPLEMENT <span className="text-primary italic">ADVISOR</span>
                 </h1>
                 <p className="text-muted-foreground max-w-2xl mx-auto font-medium">
                   Deep dive into specific supplements for your transformation goals.
