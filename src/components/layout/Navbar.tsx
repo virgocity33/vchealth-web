@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -35,16 +34,8 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-4 group">
+        <Link href="/" className="flex items-center group">
           <BrandLogo className="h-14 w-14 sm:h-20 sm:w-20 transition-transform duration-300 group-hover:scale-105" />
-          <div className="flex flex-col">
-            <span className="text-2xl font-black tracking-tighter text-white leading-none uppercase italic">
-              VC <span className="text-primary">HEALTH</span>
-            </span>
-            <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-[0.2em] leading-none mt-1.5">
-              from BLOAT to the GOAT
-            </span>
-          </div>
         </Link>
 
         {/* Desktop Nav */}

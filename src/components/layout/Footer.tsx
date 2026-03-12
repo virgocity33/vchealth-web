@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -18,16 +17,8 @@ export function Footer() {
       <div className="container max-w-7xl mx-auto px-4">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-20 mb-24">
           <div className="space-y-10">
-            <Link href="/" className="flex items-center gap-5 group">
+            <Link href="/" className="flex items-center group">
               <BrandLogo className="h-20 w-20" />
-              <div className="flex flex-col">
-                <span className="text-3xl font-black tracking-tighter text-white uppercase italic">
-                  VC <span className="text-primary">HEALTH</span>
-                </span>
-                <span className="text-[10px] font-bold text-primary uppercase tracking-widest leading-none mt-2">
-                  from BLOAT to the GOAT
-                </span>
-              </div>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs font-medium">
               Elite performance and wellness. We provide the protocols used by high-achievers to reclaim their radical vitality.
