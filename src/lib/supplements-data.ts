@@ -36,7 +36,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     benefits: ["Immune Strength", "Digestive Health", "Cleansing"],
     description: "A potent alcohol-free extract for targeted immune and digestive support.",
     detailedBenefits: "Goldenseal is a potent botanical traditionally utilized for its remarkable ability to support the body’s mucous membranes and maintain a healthy internal environment. This alcohol-free tincture is rich in berberine, a naturally occurring alkaloid that is prized for its cleansing properties and its role in supporting the immune system during times of challenge.\n\nIn addition to its targeted immune support, goldenseal is a cornerstone for those focused on deep internal purification. It supports the liver’s natural functions and assists in the removal of impurities, helping to revitalize the system from the inside out. This concentrated extract is formulated to be gentle yet effective, providing the botanical strength needed to sustain energy levels and support the body’s natural recovery processes without the use of harsh additives or alcohol.",
-    amazonUrl: "https://amzn.to/4u3omuW",
+    amazonUrl: "https://amzn.to/4bIDXIf",
   },
   {
     id: "zinc-sulfate",

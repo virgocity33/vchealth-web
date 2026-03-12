@@ -21,23 +21,23 @@ export default function ProgramPage() {
               <div className="space-y-6">
                 <div className="inline-flex items-center gap-3 text-primary">
                   <Flame className="h-6 w-6 animate-pulse" />
-                  <span className="font-black uppercase tracking-widest text-sm italic">Elite Transformation Protocol</span>
+                  <span className="font-black uppercase tracking-widest text-sm italic">Elite Transformation System</span>
                 </div>
                 <h1 className="text-5xl md:text-8xl font-black text-white tracking-tighter uppercase italic leading-[0.85]">
                   from BLOAT <br />
                   <span className="text-primary italic">to the GOAT</span>
                 </h1>
                 <p className="text-xl text-muted-foreground leading-relaxed font-medium">
-                  The definitive 90-day protocol for high-performance men. Stop following myths. Start achieving radical physiological transformation.
+                  The definitive 90-day method for high-performance men. Stop following myths. Start achieving radical physiological transformation.
                 </p>
               </div>
 
               <div className="space-y-8">
-                <h3 className="text-white font-black uppercase tracking-widest text-sm italic border-l-4 border-primary pl-4">The Protocol Includes:</h3>
+                <h3 className="text-white font-black uppercase tracking-widest text-sm italic border-l-4 border-primary pl-4">The System Includes:</h3>
                 <div className="grid gap-4">
                   {[
                     "90-Day Step-by-Step Nutrition Roadmap",
-                    "Customized High-Purity Supplement Protocol",
+                    "Customized High-Purity Supplement Method",
                     "Elite Performance Training Strategy",
                     "Weekly Private Accountability Check-ins",
                     "Direct Access to the VC Health Internal Network"
@@ -81,7 +81,7 @@ export default function ProgramPage() {
                   <span className="text-primary font-black uppercase tracking-widest text-sm">Real Results</span>
                 </div>
                 <p className="text-2xl font-black text-white italic tracking-tighter leading-tight">
-                  "I reclaimed my vitality, lost 40lbs, and finally saw my abs after 15 years. This protocol is the truth."
+                  "I reclaimed my vitality, lost 40lbs, and finally saw my abs after 15 years. This method is the truth."
                 </p>
                 <p className="text-muted-foreground font-bold uppercase text-xs mt-4 tracking-widest">— ALUMNI CLIENT</p>
               </div>
