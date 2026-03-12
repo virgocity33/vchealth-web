@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -34,25 +35,25 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 group">
-          <BrandLogo className="h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105" />
+        <Link href="/" className="flex items-center gap-4 group">
+          <BrandLogo className="h-14 w-14 sm:h-20 sm:w-20 transition-transform duration-300 group-hover:scale-105" />
           <div className="flex flex-col">
-            <span className="text-xl font-black tracking-tighter text-white leading-none uppercase italic">
+            <span className="text-2xl font-black tracking-tighter text-white leading-none uppercase italic">
               VC <span className="text-primary">HEALTH</span>
             </span>
-            <span className="text-[8px] font-bold text-muted-foreground uppercase tracking-[0.2em] leading-none mt-1">
+            <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-[0.2em] leading-none mt-1.5">
               from BLOAT to the GOAT
             </span>
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-10">
           {navItems.map((item) => (
             <Link
               key={item.name}
               href={item.href}
-              className="text-[10px] font-black text-white hover:text-primary transition-colors uppercase tracking-[0.2em] italic"
+              className="text-[11px] font-black text-white hover:text-primary transition-colors uppercase tracking-[0.2em] italic"
             >
               {item.name}
             </Link>
@@ -60,7 +61,7 @@ export function Navbar() {
           <Button
             variant="default"
             size="sm"
-            className="font-black italic glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter px-6 h-10"
+            className="font-black italic glow-primary bg-primary text-background hover:bg-secondary hover:glow-accent transition-all uppercase tracking-tighter px-8 h-12 rounded-2xl"
             asChild
           >
             <Link href="/program">Apply Now</Link>
@@ -72,26 +73,26 @@ export function Navbar() {
           className="md:hidden text-white hover:text-primary transition-colors p-2"
           onClick={() => setIsOpen(!isOpen)}
         >
-          {isOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
+          {isOpen ? <X className="h-9 w-9" /> : <Menu className="h-9 w-9" />}
         </button>
       </div>
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-2xl border-b border-white/10 p-6 animate-in slide-in-from-top-4 duration-200">
-          <div className="flex flex-col gap-6">
+        <div className="md:hidden absolute top-full left-0 right-0 bg-background/98 backdrop-blur-3xl border-b border-white/10 p-8 animate-in slide-in-from-top-4 duration-300">
+          <div className="flex flex-col gap-8">
             {navItems.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-2xl font-black italic text-white hover:text-primary transition-colors uppercase tracking-tighter"
+                className="text-3xl font-black italic text-white hover:text-primary transition-colors uppercase tracking-tighter"
                 onClick={() => setIsOpen(false)}
               >
                 {item.name}
               </Link>
             ))}
             <Button
-              className="w-full font-black italic bg-primary text-background hover:bg-secondary transition-all py-8 text-xl uppercase tracking-tighter"
+              className="w-full font-black italic bg-primary text-background hover:bg-secondary transition-all py-10 text-2xl uppercase tracking-tighter rounded-3xl shadow-2xl"
               onClick={() => setIsOpen(false)}
               asChild
             >

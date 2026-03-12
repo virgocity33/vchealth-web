@@ -25,20 +25,20 @@ export function BrandLogo({ className }: BrandLogoProps) {
           viewBox="0 0 100 100"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="w-full h-full drop-shadow-[0_0_8px_rgba(210,255,82,0.5)]"
+          className="w-full h-full drop-shadow-[0_0_12px_rgba(210,255,82,0.6)]"
         >
-          <rect width="100" height="100" rx="20" fill="white" fillOpacity="0.05" />
+          <rect width="100" height="100" rx="24" fill="white" fillOpacity="0.05" />
           <path
-            d="M30 30L50 70L70 30"
+            d="M25 35L50 75L75 35"
             stroke="hsl(var(--primary))"
-            strokeWidth="12"
+            strokeWidth="10"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           <path
-            d="M30 70L70 70"
+            d="M40 20L60 20"
             stroke="hsl(var(--primary))"
-            strokeWidth="12"
+            strokeWidth="4"
             strokeLinecap="round"
           />
         </svg>
