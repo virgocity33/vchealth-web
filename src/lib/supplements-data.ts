@@ -1,5 +1,6 @@
 
 export interface SupplementData {
+  payload?: any;
   id: string;
   slug: string;
   name: string;
@@ -97,7 +98,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     benefits: ["Alkalizing Power", "Digestive Health", "High Nutrient Density", "Metabolic Support", "Pure Enzyme Extract"],
     description: "A premier, nutrient-dense superfood that offers an exceptional concentration of live enzymes, vitamins, and minerals.",
     detailedBenefits: "Barley grass juice powder is a premier, nutrient-dense superfood that offers an exceptional concentration of live enzymes, vitamins, and minerals. Our high-purity, organic powder is derived from young, nutrient-rich barley grass through a meticulous juicing and low-temperature drying process that preserves its vital biological activity. This foundational supplement provides a rapid surge of bioavailable nutrients, making it an indispensable tool for anyone seeking to optimize their physiological resilience and maintain peak energy levels throughout the day.\n\nBeyond its dense nutritional profile, barley grass juice powder is a critical component for promoting systemic balance and metabolic efficiency. It is rich in chlorophyll and powerful antioxidants that support the body's natural cleansing processes and help maintain a healthy internal environment. Regular inclusion of this vibrant green powder in your daily wellness methods helps fortify the immune system and supports long-term vitality, ensuring your body has the clean, plant-based fuel required for elite performance and sustained wellness.",
-    amazonUrl: "https://a.co/d/0fJgoabh",
+    amazonUrl: "https://amzn.to/3Pwc4eI",
   },
   {
     id: "magnesium-glycinate",
@@ -107,7 +108,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     benefits: ["Muscle Relaxation", "Nervous System Support", "Sleep Quality", "Metabolic Balance", "High Bioavailability"],
     description: "A premium, chelated form of magnesium designed for maximum absorption and gentle digestive impact.",
     detailedBenefits: "Magnesium glycinate is a highly bioavailable form of magnesium, specifically chosen for its ability to support relaxation and deep, restorative sleep. It plays a critical role in hundreds of enzymatic reactions within the body, helping to soothe the nervous system, reduce muscle tension, and promote a sense of calm after high-intensity performance or a demanding day.\n\nOur premium magnesium formula is designed for rapid absorption and maximum efficacy, ensuring that your body receives the clean, foundational support it needs for systemic resilience. Unlike other forms of magnesium, glycinate is gentle on the digestive system, making it an ideal choice for daily inclusion in your wellness methods to maintain metabolic balance, cardiovascular health, and long-term vitality.",
-    amazonUrl: "https://a.co/d/08uj0enJ",
+    amazonUrl: "https://amzn.to/4uqIwPL",
   },
   {
     id: "nettle-tincture",
@@ -118,5 +119,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A high-purity liquid extract traditionally used to support joint health and a healthy inflammatory response.",
     detailedBenefits: "Nettle is a powerhouse botanical traditionally used to support joint health, urinary tract function, and a healthy inflammatory response. Our alcohol-free tincture provides a concentrated dose of active compounds that help maintain vitality and balance. Whether you are navigating intense training or simply looking to maintain optimal daily health, taking nettle internally provides deep-level reinforcements to help your system stay resilient, energized, and balanced.\n\nBeyond its foundational benefits, nettle is a key component for those pursuing elite performance. It supports the body's natural recovery processes and helps sustain energy levels throughout the day. This versatile extract is designed for rapid absorption, providing the clean, plant-based support needed to reclaim your radical vitality. Frequently incorporated into long-term vitality methods, this potent extract offers comprehensive, systemic support for anyone looking to build a strong, thriving foundation for their overall well-being.",
     amazonUrl: "https://amzn.to/4b4z5Op",
+  },
+  {
+    id: "micro-c-immune-power",
+    slug: "micro-c-immune-power",
+    name: "Micro-C Immune Power",
+    category: "Immune",
+    benefits: ["High-Potency Vitamin C", "Antioxidant Shield", "Collagen Support", "Bioflavonoid Complex", "Systemic Resilience"],
+    description: "A premium, high-potency Vitamin C formula specifically engineered for peak immune performance and systemic antioxidant defense.",
+    detailedBenefits: "Micro-C Immune Power is a foundational tool for those seeking elite-level immune support and systemic resilience. This high-potency formula delivers a concentrated dose of Vitamin C, a critical nutrient long-celebrated for its role in supporting the body’s natural defenses and promoting rapid cellular recovery. By providing the deep-level reinforcements needed to navigate modern environmental stressors, Micro-C helps ensure your immune system remains optimized and ready for peak performance.\n\nBeyond its core immune benefits, this formula is enhanced with a specialized blend of bioflavonoids, rose hips, and acerola fruit to maximize bioavailability and antioxidant power. It supports critical biological processes including collagen synthesis and metabolic balance, making it an indispensable part of a high-performance wellness method. Sourced for maximum purity and effectiveness, Micro-C Immune Power provides the clean, plant-based support required to maintain a strong, thriving foundation for your overall vitality.",
+    amazonUrl: "https://amzn.to/4lm2TJK",
   }
 ];
