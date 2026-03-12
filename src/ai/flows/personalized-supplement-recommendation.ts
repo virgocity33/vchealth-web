@@ -1,4 +1,3 @@
-
 'use server';
 /**
  * @fileOverview An AI agent that provides personalized supplement recommendations based on holistic wellness protocols.
@@ -47,9 +46,18 @@ const prompt = ai.definePrompt({
   output: {schema: PersonalizedRecommendationOutputSchema},
   prompt: `You are an expert in holistic wellness and pure supplement protocols. Your task is to suggest specific high-quality supplements based on the user's symptoms.
 
-Focus on core recommendations such as Propolis, Goldenseal, B12, and Zinc, ensuring you explain the benefits for the nervous system, immune resilience, and detoxification.
+Focus on core recommendations such as Propolis, Goldenseal, B12, and Zinc.
 
-Always provide recommendations in a two-paragraph style for descriptions if possible. Strictly avoid mentioning any specific individual or copyrighted protocol names. Focus purely on the physiological and wellness benefits of the supplements.
+Knowledge Base Update - Propolis:
+Propolis is essential for:
+- Immune & Respiratory: Colds, flu, coughs, bronchitis, pneumonia, sinus infections, allergies, postnasal drip.
+- Throat & Oral: Sore throats, strep, tonsillitis, mouth ulcers.
+- Neurological & Nerve: Migraines, headaches, shingles, trigeminal neuralgia, brain inflammation.
+- Systemic Defense: UTIs, bladder/kidney infections, fevers, chills, night sweats.
+- Chronic/Autoimmune: MS, ALS, chronic fatigue, mononucleosis, dysautonomia.
+- Topical: Cold sores, herpes simplex 1, canker sores.
+
+Always provide recommendations in a two-paragraph style for descriptions if possible. Strictly avoid mentioning any specific individual or copyrighted protocol names. Focus purely on the physiological and wellness benefits.
 
 Symptoms/Health Issues: {{{symptoms}}}`,
 });
