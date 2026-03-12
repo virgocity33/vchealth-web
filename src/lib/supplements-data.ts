@@ -88,5 +88,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "One of the most nutrient-dense superfoods on the planet, prized for its exceptional concentration of vitamins, minerals, and complete plant-based protein.",
     detailedBenefits: "Spirulina is one of the most nutrient-dense superfoods on the planet, prized for its exceptional concentration of vitamins, minerals, and complete plant-based protein. This ancient cyanobacteria is a powerhouse of chlorophyll and phycocyanin, offering robust antioxidant support that helps protect cells from oxidative stress. Incorporating high-purity spirulina into your daily wellness methods provides a foundational surge of bioavailable nutrients that fuel your body's most critical biological processes.\n\nBeyond its nutritional profile, spirulina is a critical tool for systemic detoxification and long-term vitality. It is specifically valued for its ability to assist in the removal of heavy metals and other environmental toxins, helping to clarify the system and reveal radical energy. This organic powder is designed for maximum absorption, ensuring that your body receives the clean, plant-based power needed to maintain elite performance and systemic balance in any environment.",
     amazonUrl: "https://a.co/d/0hbiqapg",
+  },
+  {
+    id: "barley-grass-juice-powder",
+    slug: "barley-grass-juice-powder",
+    name: "Organic Barley Grass Juice Powder",
+    category: "Daily Essentials",
+    benefits: ["Alkalizing Power", "Digestive Health", "High Nutrient Density", "Metabolic Support", "Pure Enzyme Extract"],
+    description: "A premier, nutrient-dense superfood that offers an exceptional concentration of live enzymes, vitamins, and minerals.",
+    detailedBenefits: "Barley grass juice powder is a premier, nutrient-dense superfood that offers an exceptional concentration of live enzymes, vitamins, and minerals. Our high-purity, organic powder is derived from young, nutrient-rich barley grass through a meticulous juicing and low-temperature drying process that preserves its vital biological activity. This foundational supplement provides a rapid surge of bioavailable nutrients, making it an indispensable tool for anyone seeking to optimize their physiological resilience and maintain peak energy levels throughout the day.\n\nBeyond its dense nutritional profile, barley grass juice powder is a critical component for promoting systemic balance and metabolic efficiency. It is rich in chlorophyll and powerful antioxidants that support the body's natural cleansing processes and help maintain a healthy internal environment. Regular inclusion of this vibrant green powder in your daily wellness methods helps fortify the immune system and supports long-term vitality, ensuring your body has the clean, plant-based fuel required for elite performance and sustained wellness.",
+    amazonUrl: "https://a.co/d/0fJgoabh",
   }
 ];
