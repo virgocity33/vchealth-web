@@ -20,7 +20,7 @@ export function Hero() {
         <div className="space-y-6 sm:space-y-8 text-center lg:text-left">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] sm:text-xs font-bold uppercase tracking-widest animate-pulse">
             <Zap className="h-3 w-3 fill-primary" />
-            90-Day Transformation Protocol
+            90-Day Transformation Supplements
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1] tracking-tighter text-white break-words uppercase">
             from BLOAT <br />
@@ -31,7 +31,7 @@ export function Hero() {
           </p>
           <div className="space-y-2">
             <p className="text-sm sm:text-base text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              Go from Bloat to 6-Pack with a 100% plant-based protocol. 
+              Go from Bloat to 6-Pack with a 100% plant-based method. 
               <span className="block text-white font-semibold mt-2">
                 🚫 NO cutting carbs. 🚫 NO eating buckets of protein.
               </span>
@@ -77,7 +77,7 @@ export function Hero() {
             <div className="absolute bottom-8 left-8 right-8">
               <div className="bg-black/60 backdrop-blur-md p-4 rounded-2xl border border-white/10">
                 <p className="text-primary font-black italic uppercase text-xl">"I lost 42lbs in 11 weeks without touching a protein shake."</p>
-                <p className="text-white/70 text-xs mt-1 font-bold">- MIKE, from BLOAT to the GOAT ALUMNI</p>
+                <p className="text-white/70 text-xs mt-1 font-bold">- MIKE, ALUMNI</p>
               </div>
             </div>
           </div>
