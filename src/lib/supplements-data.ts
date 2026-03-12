@@ -16,14 +16,14 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     name: "Organic Propolis Tincture",
     category: "Immune",
     benefits: [
-      "Immune & Respiratory Support",
-      "Throat & Oral Care",
-      "Neurological & Nerve Relief",
-      "Systemic Defense",
-      "Targeted Topical Relief"
+      "Daily Immune Defense",
+      "Systemic Resilience",
+      "Targeted Surface Support",
+      "Long-Term Vitality",
+      "Pure Alcohol-Free Extract"
     ],
-    description: "A potent, natural medicinal tool renowned for its powerful antibacterial and antiviral properties.",
-    detailedBenefits: "Propolis is a potent, natural medicinal tool renowned for its powerful antibacterial and antiviral properties. When sourced for high quality, it delivers an array of active protective compounds that can help the body slow down, fight, and recover from a wide variety of infections.\n\nWhether used for acute symptom relief or long-term chronic support, propolis is a highly versatile addition to any wellness routine.\n\nComprehensive Health Benefits:\nTaken internally as an intensive therapy, propolis helps address a broad spectrum of acute conditions, including:\n\nImmune & Respiratory Support: Helps combat colds, the flu, coughs, bronchitis, pneumonia, sinus infections, allergies, and postnasal drip.\n\nThroat & Oral Care: Soothes sore throats, strep throat, tonsillitis, and pain in the gums, teeth, or tongue.\n\nNeurological & Nerve Relief: Provides support for migraines, headaches, shingles, trigeminal neuralgia, and acute, unexplained neurological symptoms.\n\nSystemic Defense: Aids in addressing ear infections, UTIs, bladder and kidney infections, fevers, chills, and night sweats.\n\nTargeted Topical Relief:\nBeyond internal use, propolis works exceptionally well as a targeted topical therapy. Applying a few drops of the tincture directly to cold sores, fever blisters, herpes simplex 1, canker sores, and mouth ulcers can significantly speed up the healing process.\n\nLong-Term Wellness & Chronic Care:\nPropolis isn't just for acute illnesses; it is frequently incorporated into long-term daily supplement protocols. It provides vital, deep-level support for those managing chronic illnesses, autoimmune disorders, dysautonomia, and complex neurological conditions (such as MS, ALS, brain inflammation, and chronic fatigue issues like mononucleosis).\n\nChoosing the Right Formula:\nFor the best results, look for a high-quality, truly alcohol-free tincture. While propolis is one of the rare medicinal supplements where a trace amount of specific alcohols might not entirely negate its powerful benefits, an alcohol-free extraction is always the optimal choice for purity and effectiveness.",
+    description: "A highly concentrated, natural botanical powerhouse long revered for its ability to support the body’s immune system.",
+    detailedBenefits: "The Power of Propolis for Daily Defense\n\nPropolis is a highly concentrated, natural botanical powerhouse long revered for its ability to support the body’s immune system. Sourced from the protective resins bees use to safeguard their hives, a high-quality, alcohol-free propolis extract delivers a robust array of active compounds that help fortify your natural defenses. Whether you are navigating harsh seasonal challenges or simply looking to maintain optimal daily health, taking propolis internally provides deep-level reinforcements to help your system stay resilient, energized, and balanced.\n\nTargeted Support and Long-Term Vitality\n\nBeyond internal immune support, propolis is an exceptionally versatile tool for localized wellness. A few drops of the tincture can be applied directly to soothe the skin, promote a clear complexion, and maintain a healthy, comfortable oral environment when you need fast-acting surface support. Frequently incorporated into long-term vitality programs, this potent extract offers comprehensive, systemic support for anyone looking to build a strong, thriving foundation for their overall well-being.",
     amazonUrl: "https://amzn.to/4rh8ti1",
   },
   {

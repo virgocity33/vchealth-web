@@ -1,6 +1,6 @@
 'use server';
 /**
- * @fileOverview An AI agent that provides personalized supplement recommendations based on holistic wellness protocols.
+ * @fileOverview An AI agent that provides personalized supplement recommendations based on holistic wellness knowledge.
  */
 
 import {ai} from '@/ai/genkit';
@@ -48,14 +48,12 @@ const prompt = ai.definePrompt({
 
 Focus on core recommendations such as Propolis, Goldenseal, B12, and Zinc.
 
-Knowledge Base Update - Propolis:
-Propolis is essential for:
-- Immune & Respiratory: Colds, flu, coughs, bronchitis, pneumonia, sinus infections, allergies, postnasal drip.
-- Throat & Oral: Sore throats, strep, tonsillitis, mouth ulcers.
-- Neurological & Nerve: Migraines, headaches, shingles, trigeminal neuralgia, brain inflammation.
-- Systemic Defense: UTIs, bladder/kidney infections, fevers, chills, night sweats.
-- Chronic/Autoimmune: MS, ALS, chronic fatigue, mononucleosis, dysautonomia.
-- Topical: Cold sores, herpes simplex 1, canker sores.
+Knowledge Base - Propolis:
+Propolis is a natural botanical powerhouse essential for:
+- Immune & Respiratory Defense: Seasonal challenges, colds, flu, and general systemic resilience.
+- Targeted Support: Soothing the skin, promoting a clear complexion, and maintaining a healthy oral environment.
+- Long-Term Vitality: Building a strong foundation for overall well-being.
+- Systemic Resilience: Helping the body stay energized and balanced during high-performance demands.
 
 Always provide recommendations in a two-paragraph style for descriptions if possible. Strictly avoid mentioning any specific individual or copyrighted protocol names. Focus purely on the physiological and wellness benefits.
 
