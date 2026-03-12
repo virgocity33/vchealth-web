@@ -129,5 +129,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A premium, high-potency Vitamin C formula specifically engineered for peak immune performance and systemic antioxidant defense.",
     detailedBenefits: "Micro-C Immune Power is a foundational tool for those seeking elite-level immune support and systemic resilience. This high-potency formula delivers a concentrated dose of Vitamin C, a critical nutrient long-celebrated for its role in supporting the body’s natural defenses and promoting rapid cellular recovery. By providing the deep-level reinforcements needed to navigate modern environmental stressors, Micro-C helps ensure your immune system remains optimized and ready for peak performance.\n\nBeyond its core immune benefits, this formula is enhanced with a specialized blend of bioflavonoids, rose hips, and acerola fruit to maximize bioavailability and antioxidant power. It supports critical biological processes including collagen synthesis and metabolic balance, making it an indispensable part of a high-performance wellness method. Sourced for maximum purity and effectiveness, Micro-C Immune Power provides the clean, plant-based support required to maintain a strong, thriving foundation for your overall vitality.",
     amazonUrl: "https://amzn.to/4lm2TJK",
+  },
+  {
+    id: "lysine-tincture",
+    slug: "lysine-tincture",
+    name: "Organic L-Lysine Tincture",
+    category: "Immune",
+    benefits: ["Immune Defense", "Tissue Repair", "Systemic Resilience", "Skin Health", "Pure Alcohol-Free Extract"],
+    description: "An essential amino acid in liquid form designed for peak immune support and metabolic health.",
+    detailedBenefits: "L-Lysine is an essential amino acid that plays a critical role in the maintenance of a high-performance immune system and the production of collagen. Our high-purity, alcohol-free liquid extract is formulated for rapid absorption, ensuring your body can immediately utilize this fundamental nutrient to fortify its natural defenses. It is a cornerstone for those seeking to maintain systemic resilience and support the health of skin and tissues during times of physiological stress.\n\nBeyond its immune-boosting properties, L-Lysine is vital for maintaining metabolic balance and supporting the body's natural recovery processes. This concentrated botanical formula provides the clean, plant-based power needed to sustain vitality and protect your system from environmental challenges. By incorporating L-Lysine into your daily wellness methods, you are building a robust foundation for long-term health and elite physiological performance.",
+    amazonUrl: "https://amzn.to/40r7xg4",
   }
 ];
