@@ -1,3 +1,4 @@
+
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MM_SUPPLEMENTS } from "@/lib/supplements-data";
@@ -66,16 +67,31 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
               </div>
 
               <div className="pt-12 border-t border-white/5">
-                <Button 
-                  size="lg" 
-                  className="w-full sm:w-auto h-20 px-16 bg-primary text-background font-black text-2xl uppercase italic tracking-tighter glow-primary hover:bg-secondary hover:glow-accent transition-all flex items-center justify-center gap-4 rounded-2xl"
-                  asChild
-                >
-                  <a href={supplement.amazonUrl} target="_blank" rel="noopener noreferrer">
-                    BUY NOW <ExternalLink className="h-8 w-8" />
-                  </a>
-                </Button>
-                <p className="text-[10px] text-muted-foreground mt-6 text-center sm:text-left italic uppercase font-bold tracking-widest opacity-50">
+                <div className="flex flex-col sm:flex-row gap-6">
+                  <Button 
+                    size="lg" 
+                    className="flex-1 h-20 px-8 bg-primary text-background font-black text-2xl uppercase italic tracking-tighter glow-primary hover:bg-secondary hover:glow-accent transition-all flex items-center justify-center gap-4 rounded-2xl"
+                    asChild
+                  >
+                    <a href={supplement.amazonUrl} target="_blank" rel="noopener noreferrer">
+                      BUY NOW <ExternalLink className="h-8 w-8" />
+                    </a>
+                  </Button>
+                  
+                  {supplement.secondaryAmazonUrl && (
+                    <Button 
+                      size="lg" 
+                      variant="outline"
+                      className="flex-1 h-20 px-8 border-2 border-primary/20 text-white font-black text-2xl uppercase italic tracking-tighter hover:bg-primary/10 hover:border-primary transition-all flex items-center justify-center gap-4 rounded-2xl"
+                      asChild
+                    >
+                      <a href={supplement.secondaryAmazonUrl} target="_blank" rel="noopener noreferrer">
+                        BUY NOW <ExternalLink className="h-8 w-8" />
+                      </a>
+                    </Button>
+                  )}
+                </div>
+                <p className="text-[10px] text-muted-foreground mt-8 text-center sm:text-left italic uppercase font-bold tracking-widest opacity-50">
                   *As an Amazon Associate I earn from qualifying purchases.
                 </p>
               </div>

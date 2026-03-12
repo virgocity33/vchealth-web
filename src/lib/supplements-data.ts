@@ -8,6 +8,7 @@ export interface SupplementData {
   description: string;
   detailedBenefits: string;
   amazonUrl: string;
+  secondaryAmazonUrl?: string;
 }
 
 export const MM_SUPPLEMENTS: SupplementData[] = [
@@ -46,6 +47,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "An essential liquid mineral formula for peak immune function and systemic resilience.",
     detailedBenefits: "Zinc sulfate is a critical trace mineral that serves as a cornerstone for a high-functioning immune system and optimal metabolic performance. Our high-purity, alcohol-free liquid formula is engineered for maximum bioavailability, ensuring that your body can rapidly utilize this essential nutrient to fortify its natural defenses and maintain systemic balance against daily stressors.\n\nIn addition to its role in immune health, zinc sulfate is vital for cellular regeneration, neurological stability, and skin integrity. It is an indispensable tool for anyone pursuing a high-performance lifestyle, providing the deep-level support needed to sustain energy, promote cognitive clarity, and ensure that every biological system is operating at its peak potential.",
     amazonUrl: "https://a.co/d/02s0QYiE",
+    secondaryAmazonUrl: "https://a.co/d/0cKOxWBl"
   },
   {
     id: "lemon-balm-tincture",
