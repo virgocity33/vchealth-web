@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -55,7 +56,7 @@ export function BookingSection() {
             SECURE YOUR <span className="text-primary italic">SESSION</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-medium text-sm sm:text-base">
-            Elite 1-on-1 coaching protocol. Reclaim your radical vitality.
+            Elite 1-on-1 coaching system. Reclaim your radical vitality.
           </p>
         </div>
 
@@ -73,7 +74,7 @@ export function BookingSection() {
                 <div className="flex justify-between items-start mb-4">
                   <div className="space-y-1">
                     <span className="text-xl font-black text-white italic tracking-tighter uppercase">Deep Dive</span>
-                    <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">Full Protocol Review</p>
+                    <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest">Full System Review</p>
                   </div>
                   <RadioGroupItem value="45min" id="45min" className="sr-only" />
                   <span className="text-2xl font-black text-primary italic tracking-tighter">$99</span>
@@ -105,7 +106,7 @@ export function BookingSection() {
             <div className="p-6 rounded-[2rem] bg-white/5 border border-white/10">
               <div className="flex items-center gap-2 mb-4">
                 <ShieldCheck className="h-4 w-4 text-primary" />
-                <span className="text-[10px] font-black uppercase tracking-widest text-white italic">Protocol Assurance</span>
+                <span className="text-[10px] font-black uppercase tracking-widest text-white italic">Elite Assurance</span>
               </div>
               <p className="text-[10px] text-muted-foreground leading-relaxed uppercase font-bold tracking-wider">
                 All sessions are 100% private. We focus on performance optimization to take you from BLOAT to the GOAT.

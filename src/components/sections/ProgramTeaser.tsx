@@ -25,7 +25,7 @@ export function ProgramTeaser() {
             </h2>
             <div className="space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Our signature 100% plant-based protocol designed for high-performance men who are tired of being bloated and want to reveal elite muscle definition.
+                Our signature 100% plant-based system designed for high-performance men who are tired of being bloated and want to reveal elite muscle definition.
               </p>
               <div className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 italic font-bold text-white">
                 <Zap className="h-5 w-5 text-primary fill-primary" />
@@ -40,7 +40,7 @@ export function ProgramTeaser() {
                 className="w-full sm:w-auto px-12 py-9 bg-primary text-background font-black text-xl uppercase italic tracking-tighter glow-primary hover:bg-secondary hover:glow-accent transition-all group"
               >
                 <Link href="/program">
-                  Explore the Protocol <ChevronRight className="ml-2 h-6 w-6 group-hover:translate-x-1 transition-transform" />
+                  Explore the Method <ChevronRight className="ml-2 h-6 w-6 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </Button>
             </div>

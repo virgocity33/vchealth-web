@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -13,7 +14,7 @@ const tiers = [
     price: "$99",
     duration: "45 Minutes",
     color: "primary",
-    features: ["Full Protocol Review", "Custom Meal Strategy", "Supplement Precision", "Direct Q&A"],
+    features: ["Full System Review", "Custom Meal Strategy", "Supplement Precision", "Direct Q&A"],
     cta: "Book Deep Dive"
   },
   {
