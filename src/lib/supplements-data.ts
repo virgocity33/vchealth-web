@@ -149,5 +149,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A potent tropical botanical traditionally used for deep-level immune support and joint comfort.",
     detailedBenefits: "Cat’s claw is a powerful tropical botanical traditionally used for its remarkable ability to support the immune system and promote joint comfort. Our high-purity, alcohol-free liquid extract provides a concentrated dose of active compounds that help maintain systemic balance and fortify the body's natural defenses against modern stressors. It is an essential tool for those seeking to build a resilient foundation for long-term health.\n\nBeyond its immune benefits, cat’s claw is highly valued for its role in maintaining gut health and supporting a healthy inflammatory response. This versatile liquid formula is designed for rapid absorption, ensuring that your body receives the clean, plant-based power needed to sustain peak performance and systemic vitality. Frequently incorporated into elite wellness methods, this potent extract offers comprehensive support for your body's most critical biological processes.",
     amazonUrl: "https://amzn.to/4boXTj6",
+  },
+  {
+    id: "liquid-melatonin",
+    slug: "liquid-melatonin",
+    name: "High-Purity Liquid Melatonin",
+    category: "Neurological",
+    benefits: ["Sleep Cycle Regulation", "Antioxidant Support", "Restorative Recovery", "Rapid Absorption", "Pure Alcohol-Free Formula"],
+    description: "A high-purity liquid melatonin formula designed for rapid absorption and deep, restorative sleep recovery.",
+    detailedBenefits: "Liquid melatonin is a foundational tool for those seeking to optimize their sleep architecture and accelerate systemic recovery. Our high-purity, alcohol-free liquid formula is specifically designed to support the body’s natural circadian rhythms, ensuring you can achieve deep, restorative sleep even in high-stress environments. By facilitating a more efficient transition into sleep, this concentrated extract helps reveal radical energy and mental clarity upon waking, making it an essential component of an elite performance method.\n\nBeyond its role in sleep regulation, melatonin is one of the body’s most potent endogenous antioxidants. It provides critical cellular protection against oxidative stress and supports the health of the nervous system. This versatile liquid formula ensures maximum bioavailability, bypassing the digestive hurdles of traditional tablets to deliver the clean, plant-based support needed to maintain long-term vitality and peak physiological performance.",
+    amazonUrl: "https://amzn.to/3MW7SnW",
   }
 ];
