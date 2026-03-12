@@ -189,5 +189,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A premier botanical traditionally prized for its exceptional ability to support liver health and promote systemic detoxification.",
     detailedBenefits: "Milk thistle is a premier botanical traditionally prized for its exceptional ability to support liver health and promote systemic detoxification. Our high-purity, alcohol-free liquid extract provides a concentrated dose of silymarin, the active compound responsible for its powerful liver-protective properties. By supporting the liver's natural ability to process and eliminate toxins, milk thistle helps reveal radical energy and ensures your body's primary filtration system is operating at its peak potential.\n\nBeyond its core detox benefits, milk thistle offers significant antioxidant support and systemic resilience. It helps protect cells from oxidative stress and supports the body's natural inflammatory response, making it an essential tool for those pursuing a high-performance lifestyle. This versatile liquid formula is designed for rapid absorption, providing the clean, plant-based support needed to maintain metabolic balance and sustain elite performance throughout your transformation method.",
     amazonUrl: "https://amzn.to/4rnBwAn",
+  },
+  {
+    id: "olive-leaf-tincture",
+    slug: "olive-leaf-tincture",
+    name: "Organic Olive Leaf Tincture",
+    category: "Immune",
+    benefits: ["Immune Strength", "Cardiovascular Support", "Antioxidant Defense", "Systemic Resilience", "Pure Alcohol-Free Extract"],
+    description: "A potent botanical long-valued for its robust antioxidant properties and its ability to support a high-functioning immune system.",
+    detailedBenefits: "Olive leaf is a potent botanical long-valued for its robust antioxidant properties and its ability to support a high-functioning immune system. Our high-purity, alcohol-free liquid extract delivers a concentrated dose of oleuropein, the active compound responsible for its powerful health-promoting effects. By providing a foundational surge of protective nutrients, olive leaf helps fortify your body's natural defenses and maintain systemic balance against modern environmental challenges.\n\nBeyond its core immune benefits, olive leaf offers significant cardiovascular support and promotes overall metabolic efficiency. It is a critical tool for those pursuing a high-performance lifestyle, providing the deep-level reinforcements needed to sustain energy, promote healthy circulation, and ensure that every biological system is operating at its peak potential. This versatile liquid formula is designed for rapid absorption, making it an indispensable part of a 90-day transformation method.",
+    amazonUrl: "https://amzn.to/40rLAgN",
   }
 ];
