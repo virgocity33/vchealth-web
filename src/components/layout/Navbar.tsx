@@ -2,12 +2,11 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { getPlaceholderImage } from "@/lib/placeholder-images";
+import { BrandLogo } from "@/components/ui/brand-logo";
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -19,7 +18,6 @@ const navItems = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const logoPlaceholder = getPlaceholderImage("brand-logo");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -38,16 +36,7 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105 rounded-xl overflow-hidden border border-primary/20 bg-white/5">
-            <Image
-              src={logoPlaceholder.imageUrl}
-              alt="VC Health Logo"
-              fill
-              className="object-cover"
-              priority
-              data-ai-hint={logoPlaceholder.imageHint}
-            />
-          </div>
+          <BrandLogo className="h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105" />
           <div className="flex flex-col">
             <span className="text-xl font-black tracking-tighter text-white leading-none uppercase italic">
               VC <span className="text-primary">HEALTH</span>
