@@ -1,4 +1,3 @@
-
 export type ImagePlaceholder = {
   id: string;
   description: string;
@@ -16,31 +15,31 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "hero-medical",
     "description": "Elite fitness transformation and wellness environment",
-    "imageUrl": "https://picsum.photos/seed/vch-hero/1200/800",
-    "imageHint": "fitness wellness"
+    "imageUrl": "https://picsum.photos/seed/vch-hero-black/1200/800",
+    "imageHint": "fitness training"
   },
   {
     "id": "supp-propolis",
     "description": "High purity propolis tincture bottle",
-    "imageUrl": "https://picsum.photos/seed/vch-propolis/600/600",
+    "imageUrl": "https://picsum.photos/seed/herbal-tincture-1/600/600",
     "imageHint": "tincture bottle"
   },
   {
     "id": "supp-goldenseal",
     "description": "Premium goldenseal tincture bottle",
-    "imageUrl": "https://picsum.photos/seed/vch-goldenseal/600/600",
+    "imageUrl": "https://picsum.photos/seed/herbal-tincture-2/600/600",
     "imageHint": "herbal extract"
   },
   {
     "id": "about-mission",
     "description": "Natural healing and elite performance philosophy",
-    "imageUrl": "https://picsum.photos/seed/vch-philosophy/1000/600",
-    "imageHint": "nature power"
+    "imageUrl": "https://picsum.photos/seed/vch-performance/1000/600",
+    "imageHint": "athlete power"
   },
   {
     "id": "offer-bundle",
     "description": "The from BLOAT to the GOAT 90-day protocol results",
-    "imageUrl": "https://picsum.photos/seed/vch-transformation/800/600",
+    "imageUrl": "https://picsum.photos/seed/transformation-results/800/600",
     "imageHint": "fitness results"
   }
 ];

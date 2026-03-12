@@ -6,24 +6,24 @@
   :root {
     --background: 0 0% 0%;
     --foreground: 0 0% 98%;
-    --card: 0 0% 2%;
+    --card: 0 0% 3%;
     --card-foreground: 0 0% 98%;
-    --popover: 0 0% 1%;
+    --popover: 0 0% 2%;
     --popover-foreground: 0 0% 98%;
-    --primary: 142 100% 50%;
+    --primary: 140 100% 50%;
     --primary-foreground: 0 0% 0%;
-    --secondary: 142 80% 40%;
+    --secondary: 140 80% 40%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 5%;
+    --muted: 0 0% 7%;
     --muted-foreground: 0 0% 65%;
-    --accent: 142 100% 50%;
+    --accent: 140 100% 50%;
     --accent-foreground: 0 0% 0%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 8%;
-    --input: 0 0% 8%;
-    --ring: 142 100% 50%;
-    --radius: 0.75rem;
+    --border: 0 0% 10%;
+    --input: 0 0% 10%;
+    --ring: 140 100% 50%;
+    --radius: 1rem;
   }
 }
 
@@ -37,18 +37,17 @@
 }
 
 .glow-primary {
-  box-shadow: 0 0 35px -5px hsl(var(--primary) / 0.7);
+  box-shadow: 0 0 40px -10px hsl(var(--primary) / 0.8);
 }
 
 .glow-accent {
-  box-shadow: 0 0 35px -5px hsl(var(--accent) / 0.7);
+  box-shadow: 0 0 40px -10px hsl(var(--accent) / 0.8);
 }
 
 .text-glow {
-  text-shadow: 0 0 20px hsl(var(--primary) / 0.8);
+  text-shadow: 0 0 20px hsl(var(--primary) / 0.9);
 }
 
-/* Custom Scrollbar for Elite Feel */
 ::-webkit-scrollbar {
   width: 6px;
 }

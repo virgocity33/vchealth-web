@@ -1,4 +1,3 @@
-
 "use client";
 
 import { cn } from "@/lib/utils";
@@ -25,20 +24,19 @@ export function BrandLogo({ className }: BrandLogoProps) {
           viewBox="0 0 100 100"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="w-full h-full drop-shadow-[0_0_12px_rgba(210,255,82,0.6)]"
+          className="w-full h-full drop-shadow-[0_0_15px_rgba(0,255,100,0.8)]"
         >
-          <rect width="100" height="100" rx="24" fill="white" fillOpacity="0.05" />
           <path
             d="M25 35L50 75L75 35"
             stroke="hsl(var(--primary))"
-            strokeWidth="10"
+            strokeWidth="12"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           <path
             d="M40 20L60 20"
             stroke="hsl(var(--primary))"
-            strokeWidth="4"
+            strokeWidth="6"
             strokeLinecap="round"
           />
         </svg>
