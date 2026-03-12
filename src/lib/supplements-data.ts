@@ -179,5 +179,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A naturally occurring sulfur compound that serves as a fundamental building block for healthy joints, skin, and connective tissues.",
     detailedBenefits: "MSM (Methylsulfonylmethane) is a naturally occurring sulfur compound that serves as a fundamental building block for healthy joints, skin, and connective tissues. Our high-purity formula is specifically engineered to support structural integrity and accelerate recovery after intense physiological output. By providing a bioavailable source of sulfur, it assists in the production of collagen and keratin, which are vital for maintaining the resilience and elasticity of the body's foundational structures.\n\nIn addition to its structural benefits, MSM plays a critical role in systemic detoxification and antioxidant defense. It supports the body's natural cleansing processes and helps maintain a balanced inflammatory response, ensuring that your system remains lean and high-performing. Integrating MSM into your daily wellness method provides the deep-level reinforcements needed to reclaim your vitality and sustain peak performance throughout your transformation journey.",
     amazonUrl: "https://amzn.to/4bme54H",
+  },
+  {
+    id: "milk-thistle-tincture",
+    slug: "milk-thistle-tincture",
+    name: "Organic Milk Thistle Tincture",
+    category: "Detox",
+    benefits: ["Liver Support", "Detoxification", "Systemic Resilience", "Antioxidant Power", "Pure Alcohol-Free Extract"],
+    description: "A premier botanical traditionally prized for its exceptional ability to support liver health and promote systemic detoxification.",
+    detailedBenefits: "Milk thistle is a premier botanical traditionally prized for its exceptional ability to support liver health and promote systemic detoxification. Our high-purity, alcohol-free liquid extract provides a concentrated dose of silymarin, the active compound responsible for its powerful liver-protective properties. By supporting the liver's natural ability to process and eliminate toxins, milk thistle helps reveal radical energy and ensures your body's primary filtration system is operating at its peak potential.\n\nBeyond its core detox benefits, milk thistle offers significant antioxidant support and systemic resilience. It helps protect cells from oxidative stress and supports the body's natural inflammatory response, making it an essential tool for those pursuing a high-performance lifestyle. This versatile liquid formula is designed for rapid absorption, providing the clean, plant-based support needed to maintain metabolic balance and sustain elite performance throughout your transformation method.",
+    amazonUrl: "https://amzn.to/4rnBwAn",
   }
 ];
