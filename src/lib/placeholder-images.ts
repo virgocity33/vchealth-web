@@ -9,9 +9,9 @@ export type ImagePlaceholder = {
 export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "brand-logo",
-    "description": "VC Health Brand Logo",
-    "imageUrl": "/logo.png",
-    "imageHint": "vc health logo"
+    "description": "VC Health Brand Logo - Minimalist Wellness Icon",
+    "imageUrl": "https://picsum.photos/seed/vchealth-logo/400/400",
+    "imageHint": "minimalist logo"
   },
   {
     "id": "hero-medical",

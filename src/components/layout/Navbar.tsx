@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -37,12 +38,12 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105 rounded-xl overflow-hidden border border-primary/20">
+          <div className="relative h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105 rounded-xl overflow-hidden border border-primary/20 bg-white/5">
             <Image
               src={logoPlaceholder.imageUrl}
               alt="VC Health Logo"
               fill
-              className="object-contain"
+              className="object-cover"
               priority
               data-ai-hint={logoPlaceholder.imageHint}
             />

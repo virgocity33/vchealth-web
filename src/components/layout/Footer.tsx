@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -20,12 +21,12 @@ export function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           <div className="space-y-8">
             <Link href="/" className="flex items-center gap-4 group">
-              <div className="relative h-16 w-16 overflow-hidden rounded-2xl border border-primary/20">
+              <div className="relative h-16 w-16 overflow-hidden rounded-2xl border border-primary/20 bg-white/5">
                 <Image
                   src={logoPlaceholder.imageUrl}
                   alt="VC Health Logo"
                   fill
-                  className="object-contain"
+                  className="object-cover"
                   data-ai-hint={logoPlaceholder.imageHint}
                 />
               </div>
@@ -57,6 +58,7 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Navigation</h4>
             <ul className="space-y-5">
+              <li><Link href="/" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">Home</Link></li>
               <li><Link href="/supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">Supplements</Link></li>
               <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">1-on-1 Coaching</Link></li>
               <li><Link href="/program" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">The Program</Link></li>
@@ -66,7 +68,7 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold uppercase tracking-widest text-xs mb-8">Protocol Hub</h4>
             <ul className="space-y-5">
-              <li><Link href="/supplements#all-supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">All Protocols</Link></li>
+              <li><Link href="/supplements" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">All Protocols</Link></li>
               <li><Link href="/book" className="text-sm text-muted-foreground hover:text-primary transition-colors font-bold uppercase tracking-wider italic">Contact Us</Link></li>
             </ul>
           </div>
