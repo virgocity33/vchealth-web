@@ -1,12 +1,12 @@
+
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
-import { Star, Eye } from "lucide-react";
+import { Card, CardContent, CardFooter } from "@/components/ui/card";
+import { Eye } from "lucide-react";
 import { MM_SUPPLEMENTS } from "@/lib/supplements-data";
 
 const categories = ["All", "Daily Essentials", "Neurological", "Immune", "Detox"];
@@ -49,33 +49,17 @@ export function Supplements() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
         {filteredProducts.map((product) => (
           <Card key={product.id} className="group relative bg-card border-white/5 overflow-hidden hover:border-primary/50 transition-all duration-300 flex flex-col rounded-[2rem]">
-            <CardHeader className="p-0 relative aspect-square overflow-hidden">
-              <Link href={`/supplements/${product.slug}`}>
-                <Image
-                  src={product.image.imageUrl}
-                  alt={product.name}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-              </Link>
-              <div className="absolute top-4 left-4">
+            <CardContent className="p-8 space-y-4 flex-grow">
+              <div className="mb-4">
                 <Badge className="bg-primary text-background font-black border-none text-[10px] uppercase italic">{product.category}</Badge>
               </div>
-            </CardHeader>
-            <CardContent className="p-6 space-y-4 flex-grow">
-              <div className="flex items-start justify-between gap-2">
-                <h3 className="text-lg font-black text-white tracking-tighter leading-tight uppercase italic hover:text-primary transition-colors">
-                  <Link href={`/supplements/${product.slug}`}>{product.name}</Link>
-                </h3>
-                <div className="flex items-center gap-1 text-secondary shrink-0">
-                  <Star className="h-3 w-3 fill-current" />
-                  <span className="text-xs font-black">{product.rating}</span>
-                </div>
-              </div>
-              <p className="text-xs text-muted-foreground line-clamp-2 font-medium">{product.description}</p>
+              <h3 className="text-xl font-black text-white tracking-tighter leading-tight uppercase italic hover:text-primary transition-colors">
+                <Link href={`/supplements/${product.slug}`}>{product.name}</Link>
+              </h3>
+              <p className="text-sm text-muted-foreground line-clamp-3 font-medium">{product.description}</p>
             </CardContent>
-            <CardFooter className="p-6 pt-0 flex flex-col gap-3">
-              <div className="w-full h-px bg-white/5" />
+            <CardFooter className="p-8 pt-0 flex flex-col gap-3">
+              <div className="w-full h-px bg-white/5 mb-4" />
               <Button 
                 variant="outline"
                 className="w-full border-primary/20 text-white font-black hover:bg-primary/10 transition-all flex items-center justify-center gap-2 text-xs uppercase italic tracking-tighter h-12 rounded-xl"
