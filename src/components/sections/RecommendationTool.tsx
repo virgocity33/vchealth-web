@@ -59,7 +59,7 @@ export function RecommendationTool() {
               <label className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">What are you experiencing?</label>
               <div className="space-y-4">
                 <Textarea
-                  placeholder="Describe your brain fog, low energy, mystery symptoms... our AI will find the right protocol for you."
+                  placeholder="Describe your brain fog, low energy, mystery symptoms... our AI will find the right supplements for you."
                   value={symptoms}
                   onChange={(e) => setSymptoms(e.target.value)}
                   className="bg-white/5 border-white/10 focus:border-primary text-white text-base sm:text-lg min-h-[120px] rounded-2xl"
@@ -74,7 +74,7 @@ export function RecommendationTool() {
                   {loading ? (
                     <Loader2 className="h-5 w-5 animate-spin" />
                   ) : (
-                    <>Run Protocol Advisor <Sparkles className="ml-2 h-4 w-4" /></>
+                    <>Run Advisor <Sparkles className="ml-2 h-4 w-4" /></>
                   )}
                 </Button>
               </div>
@@ -86,7 +86,7 @@ export function RecommendationTool() {
               <div className="h-px bg-white/10 w-full" />
               <div className="flex items-center gap-3 p-4 rounded-2xl bg-primary/5 border border-primary/10 text-primary-foreground/90 text-xs sm:text-sm">
                 <AlertCircle className="h-5 w-5 text-primary shrink-0" />
-                <p className="italic font-bold">Suggested Solutions for your Protocol:</p>
+                <p className="italic font-bold">Suggested Solutions:</p>
               </div>
               <div className="grid gap-6">
                 {result.recommendations.map((rec, idx) => (
@@ -97,7 +97,7 @@ export function RecommendationTool() {
                         <p>{rec.reason}</p>
                       </div>
                       <div className="mt-6 p-4 rounded-xl bg-white/5 border border-white/5 text-[11px] sm:text-xs text-primary italic font-medium">
-                        <strong>Protocol Note:</strong> {rec.dosageNote}
+                        <strong>Note:</strong> {rec.dosageNote}
                       </div>
                       <ul className="mt-6 grid sm:grid-cols-2 gap-3">
                         {rec.benefits.map((benefit, bIdx) => (

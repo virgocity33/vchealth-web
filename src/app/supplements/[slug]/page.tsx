@@ -1,4 +1,3 @@
-
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MM_SUPPLEMENTS } from "@/lib/supplements-data";
@@ -21,11 +20,11 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
       <main className="flex-grow pt-32 pb-24">
         <div className="container max-w-4xl mx-auto px-4">
           <Link 
-            href="/#supplements" 
+            href="/supplements" 
             className="inline-flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors mb-8 group uppercase font-black italic tracking-widest text-xs"
           >
             <ChevronLeft className="h-4 w-4 group-hover:-translate-x-1 transition-transform" />
-            Back to Protocols
+            Back to Supplements
           </Link>
 
           <div className="space-y-12">
@@ -35,7 +34,7 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
                   {supplement.category}
                 </span>
                 <span className="bg-white/5 text-primary font-black text-[10px] px-4 py-2 rounded-full uppercase tracking-widest border border-primary/20 italic">
-                  Premium Protocol
+                  Premium Quality
                 </span>
               </div>
               <h1 className="text-5xl md:text-7xl font-black text-white tracking-tighter uppercase italic leading-[0.9]">
@@ -48,7 +47,7 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
 
             <div className="space-y-12">
               <div className="p-8 md:p-12 rounded-[3rem] bg-white/5 border border-white/10 glow-primary/5">
-                <h3 className="text-white font-black uppercase tracking-[0.2em] text-xs mb-8 italic border-l-4 border-primary pl-4">Protocol Analysis</h3>
+                <h3 className="text-white font-black uppercase tracking-[0.2em] text-xs mb-8 italic border-l-4 border-primary pl-4">Analysis</h3>
                 <div className="text-muted-foreground leading-relaxed whitespace-pre-line space-y-6 text-lg font-medium">
                   {supplement.detailedBenefits}
                 </div>
@@ -73,7 +72,7 @@ export default async function SupplementPage({ params }: { params: Promise<{ slu
                   asChild
                 >
                   <a href={supplement.amazonUrl} target="_blank" rel="noopener noreferrer">
-                    Secure Protocol on Amazon <ExternalLink className="h-8 w-8" />
+                    BUY NOW <ExternalLink className="h-8 w-8" />
                   </a>
                 </Button>
                 <p className="text-[10px] text-muted-foreground mt-6 text-center sm:text-left italic uppercase font-bold tracking-widest opacity-50">

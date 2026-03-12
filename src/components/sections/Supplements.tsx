@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -23,7 +22,7 @@ export function Supplements() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
         <div className="space-y-4">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tighter text-white uppercase italic leading-none">
-            TRUSTED <span className="text-primary italic">PROTOCOLS</span>
+            TRUSTED <span className="text-primary italic">SUPPLEMENTS</span>
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground max-w-xl font-medium">
             High-purity liquid extracts used in the "from BLOAT to the GOAT" 90-day transformation.
@@ -66,7 +65,7 @@ export function Supplements() {
                 asChild
               >
                 <Link href={`/supplements/${product.slug}`}>
-                  View Protocol <Eye className="h-4 w-4" />
+                  View Details <Eye className="h-4 w-4" />
                 </Link>
               </Button>
             </CardFooter>
