@@ -22,7 +22,7 @@ export function Footer() {
               <BrandLogo className="h-20 w-20" />
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs font-medium">
-              Elite performance and wellness. We provide the protocols used by high-achievers to reclaim their radical vitality.
+              Elite performance and wellness. We provide the methods used by high-achievers to reclaim their radical vitality.
             </p>
             <div className="flex gap-5">
               {[Instagram, Twitter, Facebook].map((Icon, i) => (
@@ -50,16 +50,15 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-10 italic">Protocol Access</h4>
+            <h4 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-10 italic">Direct Access</h4>
             <ul className="space-y-6">
-              <li><Link href="/supplements" className="text-xs text-muted-foreground hover:text-primary transition-colors font-black uppercase tracking-widest italic">All Protocols</Link></li>
               <li><Link href="/book" className="text-xs text-muted-foreground hover:text-primary transition-colors font-black uppercase tracking-widest italic">Apply for 1-on-1</Link></li>
             </ul>
           </div>
 
           <div className="space-y-10">
             <h4 className="text-white font-black uppercase tracking-[0.2em] text-[10px] mb-10 italic">Elite Newsletter</h4>
-            <p className="text-xs text-muted-foreground leading-relaxed font-bold uppercase tracking-wider">Join for exclusive protocol updates.</p>
+            <p className="text-xs text-muted-foreground leading-relaxed font-bold uppercase tracking-wider">Join for exclusive updates.</p>
             <div className="flex gap-3 p-2 bg-white/5 border border-white/10 rounded-2xl focus-within:border-primary/50 transition-colors">
               <input 
                 type="email" 
