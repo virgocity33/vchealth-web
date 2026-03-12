@@ -139,5 +139,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "An essential amino acid in liquid form designed for peak immune support and metabolic health.",
     detailedBenefits: "L-Lysine is an essential amino acid that plays a critical role in the maintenance of a high-performance immune system and the production of collagen. Our high-purity, alcohol-free liquid extract is formulated for rapid absorption, ensuring your body can immediately utilize this fundamental nutrient to fortify its natural defenses. It is a cornerstone for those seeking to maintain systemic resilience and support the health of skin and tissues during times of physiological stress.\n\nBeyond its immune-boosting properties, L-Lysine is vital for maintaining metabolic balance and supporting the body's natural recovery processes. This concentrated botanical formula provides the clean, plant-based power needed to sustain vitality and protect your system from environmental challenges. By incorporating L-Lysine into your daily wellness methods, you are building a robust foundation for long-term health and elite physiological performance.",
     amazonUrl: "https://amzn.to/40r7xg4",
+  },
+  {
+    id: "cats-claw-tincture",
+    slug: "cats-claw-tincture",
+    name: "Organic Cat's Claw Tincture",
+    category: "Immune",
+    benefits: ["Immune Support", "Joint Health", "Systemic Resilience", "Antioxidant Support", "Pure Alcohol-Free Extract"],
+    description: "A potent tropical botanical traditionally used for deep-level immune support and joint comfort.",
+    detailedBenefits: "Cat’s claw is a powerful tropical botanical traditionally used for its remarkable ability to support the immune system and promote joint comfort. Our high-purity, alcohol-free liquid extract provides a concentrated dose of active compounds that help maintain systemic balance and fortify the body's natural defenses against modern stressors. It is an essential tool for those seeking to build a resilient foundation for long-term health.\n\nBeyond its immune benefits, cat’s claw is highly valued for its role in maintaining gut health and supporting a healthy inflammatory response. This versatile liquid formula is designed for rapid absorption, ensuring that your body receives the clean, plant-based power needed to sustain peak performance and systemic vitality. Frequently incorporated into elite wellness methods, this potent extract offers comprehensive support for your body's most critical biological processes.",
+    amazonUrl: "https://amzn.to/4boXTj6",
   }
 ];
