@@ -1,7 +1,7 @@
 
 'use server';
 /**
- * @fileOverview This flow has been decommissioned for regulatory compliance.
+ * @fileOverview This flow has been decommissioned.
  */
 
 export async function personalizedRecommendation(input: any): Promise<any> {
