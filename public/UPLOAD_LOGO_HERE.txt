@@ -1,0 +1,1 @@
+Upload your "logo.png" file to this folder. Once uploaded, the website will automatically display it in the Navbar and Footer.
