@@ -13,8 +13,8 @@ export function Hero() {
   return (
     <section id="home" className="relative min-h-[90vh] flex items-center justify-center pt-24 pb-12 overflow-hidden">
       {/* Background Glows */}
-      <div className="absolute top-1/4 -left-20 w-64 h-64 sm:w-96 sm:h-96 bg-primary/10 rounded-full blur-[80px] sm:blur-[120px]" />
-      <div className="absolute bottom-1/4 -right-20 w-64 h-64 sm:w-96 sm:h-96 bg-secondary/10 rounded-full blur-[80px] sm:blur-[120px]" />
+      <div className="absolute top-1/4 -left-20 w-64 h-64 sm:w-96 sm:h-96 bg-primary/5 rounded-full blur-[100px] sm:blur-[150px]" />
+      <div className="absolute bottom-1/4 -right-20 w-64 h-64 sm:w-96 sm:h-96 bg-secondary/5 rounded-full blur-[100px] sm:blur-[150px]" />
 
       <div className="container max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center relative z-10">
         <div className="space-y-6 sm:space-y-8 text-center lg:text-left">
@@ -43,7 +43,7 @@ export function Hero() {
               className="w-full sm:w-auto text-base sm:text-lg px-8 py-7 font-black bg-primary text-background hover:bg-secondary hover:scale-105 transition-all glow-primary uppercase italic tracking-tighter"
               asChild
             >
-              <Link href="#offers">Claim My Spot <ArrowRight className="ml-2 h-5 w-5" /></Link>
+              <Link href="/program">Claim My Spot <ArrowRight className="ml-2 h-5 w-5" /></Link>
             </Button>
             <Button
               size="lg"
@@ -51,7 +51,7 @@ export function Hero() {
               className="w-full sm:w-auto text-base sm:text-lg px-8 py-7 font-bold border-2 border-primary/20 text-white hover:bg-primary/10 hover:border-primary transition-all uppercase tracking-tighter"
               asChild
             >
-              <Link href="#supplements">View Supplements</Link>
+              <Link href="/supplements">View Supplements</Link>
             </Button>
           </div>
           <div className="flex items-center justify-center lg:justify-start gap-6 sm:gap-8 pt-4">
@@ -73,7 +73,7 @@ export function Hero() {
               priority
               data-ai-hint="man fitness"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
             <div className="absolute bottom-8 left-8 right-8">
               <div className="bg-black/60 backdrop-blur-md p-4 rounded-2xl border border-white/10">
                 <p className="text-primary font-black italic uppercase text-xl">"I lost 42lbs in 11 weeks without touching a protein shake."</p>
