@@ -76,7 +76,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     category: "Daily Essentials",
     benefits: ["Stress Resilience", "Cortisol Balance", "Cognitive Support", "Restorative Sleep", "Pure Adaptogenic Extract"],
     description: "A premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain balance.",
-    detailedBenefits: "Ashwagandha is a premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain homeostasis. Our high-purity, alcohol-free liquid extract provides a concentrated dose of withanolides, the active compounds responsible for its powerful stress-resilient properties, making it an essential tool for those navigating high-pressure environments and seeking to reclaim their internal stability.\n\nBeyond its stress-balancing effects, Ashwagandha supports overall cognitive function, physical endurance, and systemic vitality. It helps maintain healthy cortisol levels and promotes restorative sleep, ensuring that your body and mind have the foundational support needed to recover and perform at an elite level. This versatile liquid formula is designed for rapid absorption and maximum bioavailability, providing the clean, plant-based support needed for long-term health.",
+    detailedBenefits: "Ashwagandha is a premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain homeostasis. Our high-purity, alcohol-free liquid extract provides a concentrated dose of withanolides, the active compounds responsible for its powerful stress-resilient properties, making it an essential tool for those navigating high-pressure environments and seeking to reclaim their internal stability.\n\nBeyond its stress-balancing effects, Ashwagandha supports overall cognitive function, physical endurance, and systemic vitality. It helps maintain healthy cortisol levels and promotes restorative sleep, ensuring that your body and mind have the foundational support needed to recover and perform at an level. This versatile liquid formula is designed for rapid absorption and maximum bioavailability, providing the clean, plant-based support needed for long-term health.",
     amazonUrl: "https://a.co/d/005FUdor",
   },
   {
@@ -98,5 +98,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A premier, nutrient-dense superfood that offers an exceptional concentration of live enzymes, vitamins, and minerals.",
     detailedBenefits: "Barley grass juice powder is a premier, nutrient-dense superfood that offers an exceptional concentration of live enzymes, vitamins, and minerals. Our high-purity, organic powder is derived from young, nutrient-rich barley grass through a meticulous juicing and low-temperature drying process that preserves its vital biological activity. This foundational supplement provides a rapid surge of bioavailable nutrients, making it an indispensable tool for anyone seeking to optimize their physiological resilience and maintain peak energy levels throughout the day.\n\nBeyond its dense nutritional profile, barley grass juice powder is a critical component for promoting systemic balance and metabolic efficiency. It is rich in chlorophyll and powerful antioxidants that support the body's natural cleansing processes and help maintain a healthy internal environment. Regular inclusion of this vibrant green powder in your daily wellness methods helps fortify the immune system and supports long-term vitality, ensuring your body has the clean, plant-based fuel required for elite performance and sustained wellness.",
     amazonUrl: "https://a.co/d/0fJgoabh",
+  },
+  {
+    id: "magnesium-glycinate",
+    slug: "magnesium-glycinate",
+    name: "High-Absorption Magnesium Glycinate",
+    category: "Daily Essentials",
+    benefits: ["Muscle Relaxation", "Nervous System Support", "Sleep Quality", "Metabolic Balance", "High Bioavailability"],
+    description: "A premium, chelated form of magnesium designed for maximum absorption and gentle digestive impact.",
+    detailedBenefits: "Magnesium glycinate is a highly bioavailable form of magnesium, specifically chosen for its ability to support relaxation and deep, restorative sleep. It plays a critical role in hundreds of enzymatic reactions within the body, helping to soothe the nervous system, reduce muscle tension, and promote a sense of calm after high-intensity performance or a demanding day.\n\nOur premium magnesium formula is designed for rapid absorption and maximum efficacy, ensuring that your body receives the clean, foundational support it needs for systemic resilience. Unlike other forms of magnesium, glycinate is gentle on the digestive system, making it an ideal choice for daily inclusion in your wellness methods to maintain metabolic balance, cardiovascular health, and long-term vitality.",
+    amazonUrl: "https://a.co/d/08uj0enJ",
   }
 ];
