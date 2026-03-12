@@ -108,5 +108,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A premium, chelated form of magnesium designed for maximum absorption and gentle digestive impact.",
     detailedBenefits: "Magnesium glycinate is a highly bioavailable form of magnesium, specifically chosen for its ability to support relaxation and deep, restorative sleep. It plays a critical role in hundreds of enzymatic reactions within the body, helping to soothe the nervous system, reduce muscle tension, and promote a sense of calm after high-intensity performance or a demanding day.\n\nOur premium magnesium formula is designed for rapid absorption and maximum efficacy, ensuring that your body receives the clean, foundational support it needs for systemic resilience. Unlike other forms of magnesium, glycinate is gentle on the digestive system, making it an ideal choice for daily inclusion in your wellness methods to maintain metabolic balance, cardiovascular health, and long-term vitality.",
     amazonUrl: "https://a.co/d/08uj0enJ",
+  },
+  {
+    id: "nettle-tincture",
+    slug: "nettle-tincture",
+    name: "Organic Nettle Tincture",
+    category: "Daily Essentials",
+    benefits: ["Joint Support", "Inflammatory Response", "Systemic Resilience", "Vitality", "Pure Alcohol-Free Extract"],
+    description: "A high-purity liquid extract traditionally used to support joint health and a healthy inflammatory response.",
+    detailedBenefits: "Nettle is a powerhouse botanical traditionally used to support joint health, urinary tract function, and a healthy inflammatory response. Our alcohol-free tincture provides a concentrated dose of active compounds that help maintain vitality and balance. Whether you are navigating intense training or simply looking to maintain optimal daily health, taking nettle internally provides deep-level reinforcements to help your system stay resilient, energized, and balanced.\n\nBeyond its foundational benefits, nettle is a key component for those pursuing elite performance. It supports the body's natural recovery processes and helps sustain energy levels throughout the day. This versatile extract is designed for rapid absorption, providing the clean, plant-based support needed to reclaim your radical vitality. Frequently incorporated into long-term vitality methods, this potent extract offers comprehensive, systemic support for anyone looking to build a strong, thriving foundation for their overall well-being.",
+    amazonUrl: "https://amzn.to/4b4z5Op",
   }
 ];
