@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -7,6 +6,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -18,6 +18,7 @@ const navItems = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const logoPlaceholder = getPlaceholderImage("brand-logo");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -36,18 +37,14 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105">
+          <div className="relative h-12 w-12 sm:h-16 sm:w-16 transition-transform duration-300 group-hover:scale-105 rounded-xl overflow-hidden border border-primary/20">
             <Image
-              src="/logo.png"
+              src={logoPlaceholder.imageUrl}
               alt="VC Health Logo"
               fill
               className="object-contain"
               priority
-              onError={(e) => {
-                // Fallback to a styled placeholder if logo.png isn't uploaded yet
-                const target = e.target as HTMLImageElement;
-                target.src = "https://picsum.photos/seed/vclogo/200/200";
-              }}
+              data-ai-hint={logoPlaceholder.imageHint}
             />
           </div>
           <div className="flex flex-col">

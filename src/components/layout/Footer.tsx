@@ -1,13 +1,14 @@
-
 "use client";
 
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Instagram, Twitter, Facebook } from "lucide-react";
+import { getPlaceholderImage } from "@/lib/placeholder-images";
 
 export function Footer() {
   const [year, setYear] = useState<number | null>(null);
+  const logoPlaceholder = getPlaceholderImage("brand-logo");
 
   useEffect(() => {
     setYear(new Date().getFullYear());
@@ -19,16 +20,13 @@ export function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
           <div className="space-y-8">
             <Link href="/" className="flex items-center gap-4 group">
-              <div className="relative h-16 w-16 overflow-hidden">
+              <div className="relative h-16 w-16 overflow-hidden rounded-2xl border border-primary/20">
                 <Image
-                  src="/logo.png"
+                  src={logoPlaceholder.imageUrl}
                   alt="VC Health Logo"
                   fill
                   className="object-contain"
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement;
-                    target.src = "https://picsum.photos/seed/vclogo/200/200";
-                  }}
+                  data-ai-hint={logoPlaceholder.imageHint}
                 />
               </div>
               <div className="flex flex-col">
