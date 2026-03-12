@@ -24,14 +24,14 @@ export function Offers() {
             </h2>
             <div className="space-y-4">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Stop destroying your gut with "buckets of protein" and starving yourself of carbs. Our plant-based protocol resets your metabolism and melts fat while building lean, high-performance muscle.
+                Stop destroying your gut with "buckets of protein" and starving yourself of carbs. Our plant-based system resets your metabolism and melts fat while building lean, high-performance muscle.
               </p>
               <ul className="space-y-3">
                 {[
                   "Lose up to 40lbs in 12 weeks",
                   "No carb-cutting or keto-flu",
                   "Elite plant-based nutrition strategy",
-                  "Customized protocol for high-performance men"
+                  "Customized method for high-performance men"
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-white font-bold italic text-sm">
                     <Trophy className="h-4 w-4 text-primary" /> {item}

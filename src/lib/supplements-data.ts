@@ -77,7 +77,7 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     benefits: ["Stress Resilience", "Cortisol Balance", "Cognitive Support", "Restorative Sleep", "Pure Adaptogenic Extract"],
     description: "A premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain balance.",
     detailedBenefits: "Ashwagandha is a premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain homeostasis. Our high-purity, alcohol-free liquid extract provides a concentrated dose of withanolides, the active compounds responsible for its powerful stress-resilient properties, making it an essential tool for those navigating high-pressure environments and seeking to reclaim their internal stability.\n\nBeyond its stress-balancing effects, Ashwagandha supports overall cognitive function, physical endurance, and systemic vitality. It helps maintain healthy cortisol levels and promotes restorative sleep, ensuring that your body and mind have the foundational support needed to recover and perform at an level. This versatile liquid formula is designed for rapid absorption and maximum bioavailability, providing the clean, plant-based support needed for long-term health.",
-    amazonUrl: "https://a.co/d/005FUdor",
+    amazonUrl: "https://amzn.to/4sL2TFU",
   },
   {
     id: "spirulina-powder",

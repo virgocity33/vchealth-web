@@ -1,3 +1,4 @@
+
 export type ImagePlaceholder = {
   id: string;
   description: string;
@@ -38,7 +39,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   },
   {
     "id": "offer-bundle",
-    "description": "The from BLOAT to the GOAT 90-day protocol results",
+    "description": "The from BLOAT to the GOAT 90-day method results",
     "imageUrl": "https://picsum.photos/seed/transformation-results/800/600",
     "imageHint": "fitness results"
   }
