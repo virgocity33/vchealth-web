@@ -159,5 +159,25 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A high-purity liquid melatonin formula designed for rapid absorption and deep, restorative sleep recovery.",
     detailedBenefits: "Liquid melatonin is a foundational tool for those seeking to optimize their sleep architecture and accelerate systemic recovery. Our high-purity, alcohol-free liquid formula is specifically designed to support the body’s natural circadian rhythms, ensuring you can achieve deep, restorative sleep even in high-stress environments. By facilitating a more efficient transition into sleep, this concentrated extract helps reveal radical energy and mental clarity upon waking, making it an essential component of an elite performance method.\n\nBeyond its role in sleep regulation, melatonin is one of the body’s most potent endogenous antioxidants. It provides critical cellular protection against oxidative stress and supports the health of the nervous system. This versatile liquid formula ensures maximum bioavailability, bypassing the digestive hurdles of traditional tablets to deliver the clean, plant-based support needed to maintain long-term vitality and peak physiological performance.",
     amazonUrl: "https://amzn.to/3MW7SnW",
+  },
+  {
+    id: "chaga-tincture",
+    slug: "chaga-tincture",
+    name: "Organic Chaga Tincture",
+    category: "Immune",
+    benefits: ["Antioxidant Defense", "Systemic Resilience", "Immune Support", "Rapid Absorption", "Pure Mushroom Extract"],
+    description: "A premier adaptogenic fungus, often referred to as the 'King of Mushrooms' for its exceptional concentration of antioxidant compounds.",
+    detailedBenefits: "Chaga is a premier adaptogenic fungus, often referred to as the 'King of Mushrooms' for its exceptional concentration of antioxidant compounds. Our high-purity, alcohol-free liquid extract provides a potent dose of superoxide dismutase (SOD) and betulinic acid, making it an essential tool for those seeking to fortify their system against oxidative stress and maintain peak physiological resilience in challenging environments.\n\nBeyond its antioxidant power, Chaga supports a healthy inflammatory response and overall immune function. It is a cornerstone for high-performance individuals looking to build a robust, thriving foundation for their long-term health and vitality. This concentrated liquid formula is designed for rapid absorption, providing the clean, plant-based support needed to reveal radical energy and sustain peak performance throughout your 90-day transformation method.",
+    amazonUrl: "https://amzn.to/3No8rH0",
+  },
+  {
+    id: "msm-formula",
+    slug: "msm-formula",
+    name: "High-Purity MSM",
+    category: "Daily Essentials",
+    benefits: ["Structural Integrity", "Joint Recovery", "Detox Support", "Skin Health", "Bioavailable Sulfur"],
+    description: "A naturally occurring sulfur compound that serves as a fundamental building block for healthy joints, skin, and connective tissues.",
+    detailedBenefits: "MSM (Methylsulfonylmethane) is a naturally occurring sulfur compound that serves as a fundamental building block for healthy joints, skin, and connective tissues. Our high-purity formula is specifically engineered to support structural integrity and accelerate recovery after intense physiological output. By providing a bioavailable source of sulfur, it assists in the production of collagen and keratin, which are vital for maintaining the resilience and elasticity of the body's foundational structures.\n\nIn addition to its structural benefits, MSM plays a critical role in systemic detoxification and antioxidant defense. It supports the body's natural cleansing processes and helps maintain a balanced inflammatory response, ensuring that your system remains lean and high-performing. Integrating MSM into your daily wellness method provides the deep-level reinforcements needed to reclaim your vitality and sustain peak performance throughout your transformation journey.",
+    amazonUrl: "https://amzn.to/4bme54H",
   }
 ];
