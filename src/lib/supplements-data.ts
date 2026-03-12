@@ -78,5 +78,15 @@ export const MM_SUPPLEMENTS: SupplementData[] = [
     description: "A premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain balance.",
     detailedBenefits: "Ashwagandha is a premier adaptogenic herb celebrated for its ability to help the body manage stress and maintain homeostasis. Our high-purity, alcohol-free liquid extract provides a concentrated dose of withanolides, the active compounds responsible for its powerful stress-resilient properties, making it an essential tool for those navigating high-pressure environments and seeking to reclaim their internal stability.\n\nBeyond its stress-balancing effects, Ashwagandha supports overall cognitive function, physical endurance, and systemic vitality. It helps maintain healthy cortisol levels and promotes restorative sleep, ensuring that your body and mind have the foundational support needed to recover and perform at an elite level. This versatile liquid formula is designed for rapid absorption and maximum bioavailability, providing the clean, plant-based support needed for long-term health.",
     amazonUrl: "https://a.co/d/005FUdor",
+  },
+  {
+    id: "spirulina-powder",
+    slug: "spirulina-powder",
+    name: "Organic Spirulina Powder",
+    category: "Detox",
+    benefits: ["Nutrient Density", "Heavy Metal Detox", "Cellular Energy", "Immune Support", "Bioavailable Protein"],
+    description: "One of the most nutrient-dense superfoods on the planet, prized for its exceptional concentration of vitamins, minerals, and complete plant-based protein.",
+    detailedBenefits: "Spirulina is one of the most nutrient-dense superfoods on the planet, prized for its exceptional concentration of vitamins, minerals, and complete plant-based protein. This ancient cyanobacteria is a powerhouse of chlorophyll and phycocyanin, offering robust antioxidant support that helps protect cells from oxidative stress. Incorporating high-purity spirulina into your daily wellness methods provides a foundational surge of bioavailable nutrients that fuel your body's most critical biological processes.\n\nBeyond its nutritional profile, spirulina is a critical tool for systemic detoxification and long-term vitality. It is specifically valued for its ability to assist in the removal of heavy metals and other environmental toxins, helping to clarify the system and reveal radical energy. This organic powder is designed for maximum absorption, ensuring that your body receives the clean, plant-based power needed to maintain elite performance and systemic balance in any environment.",
+    amazonUrl: "https://a.co/d/0hbiqapg",
   }
 ];
