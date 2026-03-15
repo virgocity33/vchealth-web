@@ -7,13 +7,13 @@ import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
 /**
  * WEBSITE SETTINGS
  * 
- * Replace 'https://YOUR_NEW_DOMAIN.com' with your actual domain name 
- * from Namecheap (e.g., https://vchealth.com).
+ * Replace 'https://vchealth.com' with your actual domain name 
+ * if it's different.
  */
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
   description: 'Pure, high-quality supplements curated for peak wellness methods. Reclaim your vitality.',
-  metadataBase: new URL('https://YOUR_NEW_DOMAIN.com'), 
+  metadataBase: new URL('https://vchealth.com'), 
 };
 
 export default function RootLayout({
