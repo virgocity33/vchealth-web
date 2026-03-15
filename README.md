@@ -10,15 +10,17 @@ If you see "command not found", don't worry! Just keep going. Follow these steps
 - Go to [GitHub Token Settings](https://github.com/settings/tokens).
 - Click **Generate new token (classic)**.
 - Name it "Firebase" and check the box for **repo**.
-- Click Generate at the bottom.
-- **COPY THAT TOKEN!** You will need it in Step 2.
+- Scroll to the bottom and click **Generate token**.
+- **COPY THAT TOKEN!** (It starts with `ghp_`). You will need it in Step 2.
 
 ### 2. Run these in the Terminal (ONE BY ONE)
 Copy each line below, paste it into the terminal, and hit **Enter**:
 
-1. `git add .`
-2. `git commit -m "Going live"`
-3. `git push -u origin main`
+1. `git remote remove origin`
+2. `git remote add origin https://github.com/VC-HEALTH/vchealth-web.git`
+3. `git add .`
+4. `git commit -m "Final push"`
+5. `git push -u origin main`
 
 ### 3. When it asks for login:
 - **Username**: Type `VC-HEALTH` and hit Enter.
