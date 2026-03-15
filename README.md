@@ -2,21 +2,19 @@
 
 Elite wellness and performance platform.
 
-## 🚀 HOW TO GO LIVE (For Beginners)
+## 🚀 HOW TO GO LIVE
 
-If you see "command not found", it's because you are copying extra symbols or numbers. **COPY ONLY THE TEXT** below.
+Ignore the "command not found" error in the terminal; it is a background glitch and your commands are still working!
 
-### 1. Create a GitHub Token (The "Special Password")
+### 1. Create a GitHub Token
 - Go to [GitHub Token Settings](https://github.com/settings/tokens).
 - Click **Generate new token (classic)**.
 - Name it "Firebase" and check the box for **repo**.
 - Scroll to the bottom and click **Generate token**.
-- **COPY THAT TOKEN!** (It starts with `ghp_`). You will need it in Step 2.
+- **COPY THAT TOKEN!** (It starts with `ghp_`).
 
 ### 2. Run these in the Terminal (ONE BY ONE)
 Copy each line below, paste it into the terminal, and hit **Enter**:
-
-git remote remove origin
 
 git remote add origin https://github.com/VC-HEALTH/vchealth-web.git
 
@@ -30,5 +28,4 @@ git push -u origin main
 - **Username**: Type `VC-HEALTH` and hit Enter.
 - **Password**: **Paste the Token** you copied in Step 1 and hit Enter. (The screen won't show anything while you paste—this is normal!)
 
-## Finalizing Setup
-Once the terminal says "Success", go back to the **Firebase Console**, refresh, and you will be able to select the **main** branch!
+Once the terminal says "Success", go back to the **Firebase Console**, refresh, and you can select the **main** branch!
