@@ -4,7 +4,6 @@ import { Toaster } from "@/components/ui/toaster";
 import { FirebaseClientProvider } from "@/firebase/client-provider";
 import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
 
-// Once your domain is verified in App Hosting, update the URL below
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
   description: 'Pure, high-quality supplements curated for peak wellness methods. Reclaim your vitality.',
