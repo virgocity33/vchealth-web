@@ -8,7 +8,7 @@ import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
  * WEBSITE SETTINGS
  * 
  * Replace 'https://vchealth.com' with your actual domain name 
- * if it's different.
+ * if you haven't connected it yet.
  */
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
