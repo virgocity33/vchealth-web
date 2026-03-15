@@ -3,10 +3,12 @@
 /**
  * FIREBASE CONFIGURATION
  * 
- * 1. Go to your Firebase Console (console.firebase.google.com)
- * 2. Click Project Settings (Gear Icon)
- * 3. Scroll to "Your apps" and click the Web icon (</>)
- * 4. Paste your values below.
+ * To find these values:
+ * 1. Open your Firebase Console (console.firebase.google.com)
+ * 2. Click the Gear Icon (Project Settings)
+ * 3. Look for "Your apps" section at the bottom.
+ * 4. Click the Web icon (</>) if you haven't added an app yet, or select your web app.
+ * 5. Copy the 'firebaseConfig' object and paste the values below.
  */
 export const firebaseConfig = {
   apiKey: "PASTE_YOUR_API_KEY_HERE",
