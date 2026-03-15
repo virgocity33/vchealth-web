@@ -4,7 +4,7 @@ Elite wellness and performance platform.
 
 ## 🚀 HOW TO GO LIVE (For Beginners)
 
-If you see "command not found", it's because you are copying extra symbols. **COPY ONLY THE TEXT** after the prompt.
+If you see "command not found", it's because you are copying extra symbols or numbers. **COPY ONLY THE TEXT** below.
 
 ### 1. Create a GitHub Token (The "Special Password")
 - Go to [GitHub Token Settings](https://github.com/settings/tokens).
@@ -28,7 +28,7 @@ git push -u origin main
 
 ### 3. When it asks for login:
 - **Username**: Type `VC-HEALTH` and hit Enter.
-- **Password**: **Paste the Token** you copied earlier and hit Enter. (The screen won't show anything while you paste—this is normal!)
+- **Password**: **Paste the Token** you copied in Step 1 and hit Enter. (The screen won't show anything while you paste—this is normal!)
 
 ## Finalizing Setup
-Once the terminal says "Success", go back to the **Firebase Console**, refresh, and select the **main** branch to finish your website!
+Once the terminal says "Success", go back to the **Firebase Console**, refresh, and you will be able to select the **main** branch!
