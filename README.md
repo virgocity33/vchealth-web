@@ -1,34 +1,32 @@
-# VC Health Website
+# VC Health Website - DEPLOYMENT SUCCESS!
 
-Elite wellness and performance platform.
+Your elite wellness platform code is now securely on GitHub.
 
-## 🚀 HOW TO GO LIVE
+## 🚀 FINAL STEP: GO LIVE IN FIREBASE
 
-**IMPORTANT:** Ignore the "command not found" error that appears after every line in the terminal. It is a background glitch in the terminal window and DOES NOT mean your commands failed.
+1. Go back to your **Firebase Console** browser tab.
+2. **Refresh the page**.
+3. You will now see your repository (`vchealth-web`) and can select the **main** branch.
+4. Click **Next** or **Deploy**.
+5. Firebase will start building your site! This usually takes 2–3 minutes.
 
-### 1. Create a GitHub Token (CRITICAL STEP)
-If you don't use a token, you will get a "Repository not found" error.
-- Go to [GitHub Token Settings](https://github.com/settings/tokens/new).
-- Name it "Firebase" and check the **repo** box.
-- Click **Generate token** at the bottom.
-- **COPY THE TOKEN!** It starts with `ghp_`. (You won't see it again).
+## 🛠 POST-LAUNCH: CONNECTING THE DATABASE
+Once your site is building, you need to link the live website to your actual Firebase database:
 
-### 2. Connect and Push (ONE BY ONE)
-Copy each line below, paste it into the terminal, and hit **Enter**:
+1. In the Firebase Console, click the **Gear Icon** (top left) -> **Project Settings**.
+2. Scroll down to **Your apps** and find the Web App config (it looks like a list of keys).
+3. Copy the values for `apiKey`, `authDomain`, `projectId`, etc.
+4. Open `src/firebase/config.ts` in this editor and paste the values.
+5. **Save the file** and push the update to GitHub:
+   - Run `git add .`
+   - Run `git commit -m "Add firebase config"`
+   - Run `git push`
 
-git remote remove origin
+---
 
-git remote add origin https://VC-HEALTH@github.com/VC-HEALTH/vchealth-web.git
-
-git add .
-
-git commit -m "Final push"
-
-git push -u origin main
-
-### 3. When prompted:
-- **Username**: Type `VC-HEALTH` and hit Enter.
-- **Password**: **PASTE THE TOKEN** (starts with `ghp_`) and hit Enter. 
-  *(Note: The terminal will not show any characters while you paste. This is normal! Just paste once and hit Enter.)*
-
-Once it says "Done" or "Branch main set up to track", go back to the **Firebase Console**, refresh, and you can select the **main** branch!
+### COMMAND REFERENCE
+If you ever need to push new changes to your site in the future:
+1. Make your changes in the editor.
+2. In the terminal: `git add .`
+3. In the terminal: `git commit -m "description of change"`
+4. In the terminal: `git push`
