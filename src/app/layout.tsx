@@ -7,7 +7,7 @@ import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
   description: 'Pure, high-quality supplements curated for peak wellness methods. Reclaim your vitality.',
-  metadataBase: new URL('https://vchealth.com'), // REPLACE with your actual Namecheap domain once verified
+  metadataBase: new URL('https://YOUR_NEW_NAMECHEAP_DOMAIN.com'), // REPLACE with your actual domain (e.g., https://vchealth.com)
 };
 
 export default function RootLayout({
