@@ -1,38 +1,23 @@
-# VC Health - Deployment Instructions
+# VC Health - Final Deployment Fix
 
-Follow these exact steps to get your site live. If you see `bash: __vsc_prompt_cmd_original: command not found`, **ignore it**—it is a system glitch and your commands are working.
+If you are getting "Repository not found," follow these exact steps. **Do not copy numbers or symbols like `.` or ` ` at the end of lines.**
 
-## 🚀 STEP 1: THE "NUCLEAR OPTION" (Fixes Not Found Error)
+## 🚀 THE ULTIMATE FORCE PUSH
 
-If you are getting "Repository not found," run these three commands one by one.
+Copy this entire command, but **replace `YOUR_TOKEN` with your actual GitHub token** before pressing Enter:
 
-1. **Clean the link**:
-   `git remote remove origin`
-
-2. **Add the link WITH your token** (Replace `YOUR_TOKEN` with your GitHub token):
-   `git remote add origin https://YOUR_TOKEN@github.com/VC-HEALTH/vchealth-web.git`
-
-3. **Final Push**:
-   `git push -u origin main`
+`git push https://YOUR_TOKEN@github.com/VC-HEALTH/vchealth-web.git main`
 
 ---
 
-## 🛠 STEP 2: ACTIVATE IN FIREBASE
+## 🛠 IF THAT STILL SAYS "NOT FOUND"
+If the command above fails, it means one of two things:
+1. **Typo in Repo Name**: Go to your GitHub dashboard. Is the repository named exactly `vchealth-web`? If it is just `vchealth`, change the command to match.
+2. **Wrong Token**: Ensure the token you created has the **"repo"** checkbox checked on GitHub.
 
-Once the terminal says "Success" or "Everything up-to-date":
-
+## 🛠 FINAL STEP (In Firebase Console)
+Once the terminal says "Success":
 1. Go to your **Firebase Console**.
 2. **Refresh the page**.
-3. You will now see your repository and can select the **main** branch.
-4. Click **Next** or **Deploy**.
-
-## 🛠 STEP 3: CONNECT DATABASE
-
-Once the site is building:
-1. Go to **Project Settings** (Gear Icon) in Firebase.
-2. Find your **Web App Config**.
-3. Update `src/firebase/config.ts` with your keys.
-4. Save and run these to update:
-   - `git add .`
-   - `git commit -m "Update config"`
-   - `git push`
+3. Select the **main** branch.
+4. Click **Deploy**.
