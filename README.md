@@ -1,23 +1,29 @@
-# VC Health - Final Deployment Fix
+# VC Health - Deployment Instructions
 
-If you are getting "Repository not found," follow these exact steps. **Do not copy numbers or symbols like `.` or ` ` at the end of lines.**
+The "Repository not found" error happened because we were using the wrong username. Your GitHub username is **virgocity33**.
 
-## 🚀 THE ULTIMATE FORCE PUSH
+## 🚀 THE FIX (Copy & Paste these)
 
-Copy this entire command, but **replace `YOUR_TOKEN` with your actual GitHub token** before pressing Enter:
+Run these three commands one by one. Replace `YOUR_TOKEN` with your GitHub token.
 
-`git push https://YOUR_TOKEN@github.com/VC-HEALTH/vchealth-web.git main`
+1. **Reset the connection**:
+`git remote remove origin`
+
+2. **Add the correct link**:
+`git remote add origin https://github.com/virgocity33/vchealth-web.git`
+
+3. **Push the code (The Force Push)**:
+`git push https://YOUR_TOKEN@github.com/virgocity33/vchealth-web.git main`
 
 ---
 
-## 🛠 IF THAT STILL SAYS "NOT FOUND"
-If the command above fails, it means one of two things:
-1. **Typo in Repo Name**: Go to your GitHub dashboard. Is the repository named exactly `vchealth-web`? If it is just `vchealth`, change the command to match.
-2. **Wrong Token**: Ensure the token you created has the **"repo"** checkbox checked on GitHub.
+## 🛠 IF IT STILL SAYS "NOT FOUND"
+If `vchealth-web` fails, try this command instead (it uses your other repository name):
 
-## 🛠 FINAL STEP (In Firebase Console)
+`git push https://YOUR_TOKEN@github.com/virgocity33/VC-HEALTH.git main`
+
+## 🛠 FINAL STEP
 Once the terminal says "Success":
 1. Go to your **Firebase Console**.
 2. **Refresh the page**.
-3. Select the **main** branch.
-4. Click **Deploy**.
+3. The **main** branch will now be available for selection!
