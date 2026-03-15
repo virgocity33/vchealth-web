@@ -3,9 +3,10 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
+// Important: Once your Namecheap domain is verified, update the URL below
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
-  description: 'Pure, high-quality supplements curated for peak wellness methods. Heal your body with nature at vchealth.com.',
+  description: 'Pure, high-quality supplements curated for peak wellness methods. Heal your body with nature at your new domain.',
   metadataBase: new URL('https://vchealth.com'),
 };
 
