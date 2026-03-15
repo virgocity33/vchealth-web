@@ -4,7 +4,7 @@ Elite wellness and performance platform.
 
 ## 🚀 HOW TO GO LIVE (For Beginners)
 
-If you see "command not found", don't worry! Just keep going. Follow these steps exactly:
+If you see "command not found", it's because you are copying extra symbols. **COPY ONLY THE TEXT** after the prompt.
 
 ### 1. Create a GitHub Token (The "Special Password")
 - Go to [GitHub Token Settings](https://github.com/settings/tokens).
@@ -16,11 +16,15 @@ If you see "command not found", don't worry! Just keep going. Follow these steps
 ### 2. Run these in the Terminal (ONE BY ONE)
 Copy each line below, paste it into the terminal, and hit **Enter**:
 
-1. `git remote remove origin`
-2. `git remote add origin https://github.com/VC-HEALTH/vchealth-web.git`
-3. `git add .`
-4. `git commit -m "Final push"`
-5. `git push -u origin main`
+git remote remove origin
+
+git remote add origin https://github.com/VC-HEALTH/vchealth-web.git
+
+git add .
+
+git commit -m "Final push"
+
+git push -u origin main
 
 ### 3. When it asks for login:
 - **Username**: Type `VC-HEALTH` and hit Enter.
