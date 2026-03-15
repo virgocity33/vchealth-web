@@ -1,15 +1,14 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { FirebaseClientProvider } from "@/firebase/client-provider";
 import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
 
-// Important: Once your Namecheap domain is verified, update the URL below
+// Once your domain is verified in App Hosting, update the URL below
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
-  description: 'Pure, high-quality supplements curated for peak wellness methods. Heal your body with nature at your new domain.',
-  metadataBase: new URL('https://vchealth.com'), // Replace with your actual connected domain
+  description: 'Pure, high-quality supplements curated for peak wellness methods. Reclaim your vitality.',
+  metadataBase: new URL('https://vchealth.com'), // Replace with your actual Namecheap domain
 };
 
 export default function RootLayout({
