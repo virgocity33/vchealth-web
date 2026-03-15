@@ -18,7 +18,7 @@ Copy each line below, paste it into the terminal, and hit **Enter**:
 
 git remote remove origin
 
-git remote add origin https://github.com/VC-HEALTH/vchealth-web.git
+git remote add origin https://VC-HEALTH@github.com/VC-HEALTH/vchealth-web.git
 
 git add .
 
