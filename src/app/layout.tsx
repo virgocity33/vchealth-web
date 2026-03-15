@@ -4,10 +4,16 @@ import { Toaster } from "@/components/ui/toaster";
 import { FirebaseClientProvider } from "@/firebase/client-provider";
 import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
 
+/**
+ * WEBSITE SETTINGS
+ * 
+ * Replace 'https://YOUR_NEW_DOMAIN.com' with your actual domain name 
+ * from Namecheap (e.g., https://vchealth.com).
+ */
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
   description: 'Pure, high-quality supplements curated for peak wellness methods. Reclaim your vitality.',
-  metadataBase: new URL('https://YOUR_NEW_NAMECHEAP_DOMAIN.com'), // REPLACE with your actual domain (e.g., https://vchealth.com)
+  metadataBase: new URL('https://YOUR_NEW_DOMAIN.com'), 
 };
 
 export default function RootLayout({
