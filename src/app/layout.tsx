@@ -7,8 +7,8 @@ import { FirebaseErrorListener } from "@/components/FirebaseErrorListener";
 /**
  * WEBSITE SETTINGS
  * 
- * Replace 'https://vchealth.com' with your actual domain name 
- * once your Namecheap connection is verified.
+ * Your domain 'vchealth.com' is now set as the primary base URL.
+ * Once your Namecheap connection is verified in Firebase, this will be active.
  */
 export const metadata: Metadata = {
   title: 'VC Health | Premium Wellness & Vitality Supplements',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://vchealth.com'), 
 };
 
-export default function RootLayout({
+export default function RootLayer({
   children,
 }: Readonly<{
   children: React.ReactNode;
